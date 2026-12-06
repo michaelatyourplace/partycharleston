@@ -4,17 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Charleston SC Bachelorette Party | Party Charleston | Charleston Bachelorette Party Ideas</title>
-  <meta name="description" content="Charleston SC bachelorette party ideas, the best activities, where to eat and drink, where to stay, and who to call for decor and planning. Plan your bachelorette party in Charleston SC here.">
+  <title>Charleston SC Bachelorette Party: Ideas, Activities &amp; Itinerary | Party Charleston</title>
+  <meta name="description" content="Plan a Charleston SC bachelorette party: the best bachelorette ideas and activities with real prices, a 3-day itinerary, boat days, where to stay, nightlife, and what it costs per person.">
   <link rel="canonical" href="https://www.partycharleston.com/bach-party/index.html">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/favicon.png">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Charleston SC Bachelorette Party">
-  <meta property="og:description" content="Harbor cruises, brunch spots, rooftop bars, decor planners, places to stay, and nightlife for a Charleston bachelorette weekend.">
+  <meta property="og:site_name" content="Party Charleston">
+  <meta property="og:title" content="Charleston Bachelorette Party Guide: Ideas, Itinerary &amp; Costs">
+  <meta property="og:description" content="Kayak tours, brunch spots, rooftop bars, private shows, decor planners, places to stay, and nightlife for a Charleston bachelorette weekend, with prices.">
   <meta property="og:url" content="https://www.partycharleston.com/bach-party/index.html">
   <meta property="og:image" content="https://www.partycharleston.com/bach-party/images/palma2.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Charleston Bachelorette Party Guide: Ideas, Itinerary &amp; Costs">
+  <meta name="twitter:description" content="A local's guide to a Charleston SC bachelorette weekend, with real prices and a 3-day plan.">
+  <meta name="twitter:image" content="https://www.partycharleston.com/bach-party/images/palma2.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,6 +64,7 @@
     .page { width: min(1160px, 100% - 2rem); margin-inline: auto; }
     .measure { max-width: 950px; }
     .measure-tight { max-width: 760px; }
+    section[id], div[id] { scroll-margin-top: 110px; }
 
     /* ---------- Header ---------- */
     .topbar { background: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
@@ -78,6 +84,11 @@
       letter-spacing: .03em; text-decoration: none; border-radius: 999px; padding: .75rem 1.75rem; line-height: 1.2;
     }
     .pill-btn:hover { background: var(--pink-ink); color: #fff; }
+    .pill-btn--ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+    .pill-btn--ghost:hover { background: var(--ink); color: #fff; }
+    .callout .pill-btn--ghost, .ride-lead .pill-btn--ghost { color: #fff; border-color: #fff; }
+    .callout .pill-btn--ghost:hover, .ride-lead .pill-btn--ghost:hover { background: #fff; color: var(--ink); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
 
     /* ---------- Article head ---------- */
     .crumbs { font-size: .95rem; color: var(--ink-soft); padding-top: 1.75rem; }
@@ -121,20 +132,21 @@
     .share svg { width: 20px; height: 20px; fill: currentColor; }
     .share .copied { font-size: .9rem; color: var(--pink); font-weight: 600; }
 
-    /* ---------- Intro + read more ---------- */
+    /* ---------- Intro ---------- */
     .lede { font-size: 1.25rem; }
-    .read-more-text { color: var(--ink-soft); }
-    .read-more-text h3 { font-family: var(--body); font-weight: 700; font-size: 1.15rem; color: var(--ink); margin: 1.25rem 0 .4rem; }
-    .read-more-toggle {
-      display: inline-flex; align-items: center; gap: .4rem; background: none; border: 0; padding: 0; cursor: pointer;
-      font-weight: 700; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; color: var(--pink);
-    }
-    .read-more-toggle:hover { color: var(--ink); }
-    .read-more-toggle .chevron { display: inline-block; transition: transform .2s ease; }
-    .read-more-toggle[aria-expanded="true"] .chevron { transform: rotate(180deg); }
-    .read-more-toggle .label-less { display: none; }
-    .read-more-toggle[aria-expanded="true"] .label-more { display: none; }
-    .read-more-toggle[aria-expanded="true"] .label-less { display: inline; }
+
+    /* At a glance */
+    .glance { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.5rem, 3vw, 2.25rem); margin-top: 2rem; }
+    .glance__title { font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--pink); margin: 0 0 1rem; }
+    .glance dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.1rem 2rem; margin: 0; }
+    .glance dt { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.25rem; line-height: 1; margin-bottom: .3rem; }
+    .glance dd { margin: 0; font-size: 1rem; color: #2E2C2A; line-height: 1.55; }
+
+    /* TikTok strip */
+    .tt-strip { display: flex; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; flex-wrap: wrap; background: var(--pink); color: #fff; border-radius: 18px; padding: 1.1rem 1.5rem; margin-top: 1.5rem; }
+    .tt-strip p { margin: 0; font-weight: 600; font-size: 1.05rem; line-height: 1.45; }
+    .tt-strip a { color: #fff; font-weight: 700; white-space: nowrap; }
+    .tt-strip a:hover { color: var(--ink); }
 
     /* Jump links */
     .jump { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2.25rem 0 0; padding: 0; list-style: none; }
@@ -185,11 +197,90 @@
     .party-list a.inline-guide { font-size: .95rem; font-weight: 600; }
     .more-reading p { color: var(--ink-soft); }
 
+    /* Category sub-heads inside the ideas grid */
+
+    /* ---------- Card filters ---------- */
+    .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.75rem; }
+    .filters button { border: 2px solid var(--ink); background: transparent; color: var(--ink); border-radius: 999px; padding: .4rem 1rem; font-weight: 600; font-size: .95rem; cursor: pointer; }
+    .filters button:hover { background: var(--paper-deep); }
+    .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+    .filter-empty { font-size: .95rem; color: var(--ink-soft); margin: -1rem 0 1rem; min-height: 1px; }
+    #ideaGrid .col[hidden] { display: none !important; }
+
+    /* ---------- Vibe picker ---------- */
+    .vibe { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 1.5rem; height: 100%; }
+    .vibe img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; margin-bottom: 1rem; background: var(--paper-deep); display: block; }
+    .vibe.is-empty img { display: none; }
+    .reels { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 1.25rem; }
+    @media (max-width: 575px) { .reels { grid-template-columns: repeat(2, 1fr); gap: .75rem; } }
+    .wide-video { margin: 1.5rem 0 0; }
+    .wide-video video { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 22px; background: var(--ink); display: block; }
+    .pic-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .pic-row figure { margin: 0 !important; }
+    .pic-row img { width: 100%; aspect-ratio: 4 / 3 !important; object-fit: cover; border-radius: 16px !important; display: block; background: var(--paper-deep); }
+    .pic-row figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: .4rem; font-weight: 600; }
+    .ride-lead .pic-row figcaption { color: rgba(255,255,255,.7); }
+    .reels figure { margin: 0; }
+    .reels video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: var(--ink); display: block; }
+    .vibe__label { display: inline-block; font-weight: 700; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #fff; border-radius: 999px; padding: .3rem .85rem; margin-bottom: .8rem; }
+    .vibe h3 { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.6rem; line-height: 1; margin: 0 0 .6rem; }
+    .vibe p { font-size: 1rem; color: #2E2C2A; line-height: 1.6; margin: 0 0 .6rem; }
+    .vibe p:last-child { margin-bottom: 0; }
+    .vibe .vibe__plan { font-size: .95rem; color: var(--ink-soft); }
+
+    /* ---------- Timeline ---------- */
+    .timeline { list-style: none; margin: 0; padding: 0; border-left: 3px solid var(--pink); }
+    .timeline li { position: relative; padding: 0 0 1.5rem 1.5rem; }
+    .timeline li:last-child { padding-bottom: 0; }
+    .timeline li::before { content: ""; position: absolute; left: -9px; top: .45rem; width: 15px; height: 15px; border-radius: 50%; background: var(--paper); border: 3px solid var(--pink); }
+    .timeline b { display: block; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.35rem; line-height: 1.1; }
+    .timeline span { display: block; color: #2E2C2A; font-size: 1rem; line-height: 1.6; }
+
+    /* ---------- Guide tiles ---------- */
+    .guide-tile { display: block; height: 100%; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1.25rem 1.35rem; color: var(--ink); text-decoration: none; transition: border-color .15s ease, transform .15s ease; }
+    .guide-tile:hover { border-color: var(--pink); color: var(--ink); transform: translateY(-3px); }
+    @media (prefers-reduced-motion: reduce) { .guide-tile { transition: none; } .guide-tile:hover { transform: none; } }
+    .guide-tile strong { display: block; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.4rem; line-height: 1; margin-bottom: .45rem; }
+    .guide-tile span { display: block; font-size: .95rem; color: var(--ink-soft); line-height: 1.5; }
+    .guide-tile em { display: inline-block; margin-top: .6rem; font-style: normal; font-weight: 700; font-size: .9rem; color: var(--pink); }
+
     /* ---------- Nightlife list ---------- */
     .party-list { list-style: none; padding: 0; margin: 0; }
     .party-list li { border-top: 1px solid var(--line); padding: 1rem 0; }
     .party-list a { font-weight: 700; font-size: 1.15rem; }
     .party-list p { margin: .25rem 0 0; color: var(--ink-soft); font-size: 1rem; line-height: 1.55; }
+
+    /* ---------- Itinerary ---------- */
+    .itin { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    @media (max-width: 991px) { .itin { grid-template-columns: 1fr; } }
+    .itin__day { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 1.5rem; }
+    .itin__day h3 { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.75rem; line-height: 1; margin: 0 0 1rem; }
+    .itin__day h3 small { display: block; font-family: var(--body); font-style: normal; font-weight: 600; font-size: .8rem; letter-spacing: .12em; color: var(--pink); margin-bottom: .35rem; }
+    .itin__day ol { list-style: none; margin: 0; padding: 0; }
+    .itin__day li { border-top: 1px solid var(--line); padding: .7rem 0; font-size: 1rem; line-height: 1.55; color: #2E2C2A; }
+    .itin__day li b { display: block; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+
+    /* ---------- Budget table ---------- */
+    .budget { width: 100%; border-collapse: collapse; background: #fff; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); font-size: 1rem; }
+    .budget th, .budget td { padding: .85rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    .budget thead th { background: var(--ink); color: #fff; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; }
+    .budget tbody th { font-weight: 700; }
+    .budget tfoot td, .budget tfoot th { font-weight: 700; background: var(--paper-deep); border-bottom: 0; }
+    .table-wrap { overflow-x: auto; }
+
+    /* ---------- Tips ---------- */
+    .tips { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .tips li { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1.15rem 1.25rem; font-size: 1rem; line-height: 1.55; color: #2E2C2A; }
+    .tips li strong { display: block; color: var(--ink); margin-bottom: .2rem; }
+
+    /* ---------- FAQ ---------- */
+    .faq details { border-top: 1px solid var(--line); padding: 1.1rem 0; }
+    .faq details:last-child { border-bottom: 1px solid var(--line); }
+    .faq summary { cursor: pointer; font-weight: 700; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--pink); font-size: 1.5rem; line-height: 1; }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq details p { margin: .6rem 0 0; color: var(--ink-soft); font-size: 1.05rem; }
 
     /* ---------- Callout ---------- */
     .callout { background: var(--ink); color: #fff; border-radius: 22px; padding: clamp(1.75rem, 4vw, 3rem); margin-top: 4.5rem; text-align: center; }
@@ -198,6 +289,7 @@
 
     /* ---------- Eat & drink guide ---------- */
     .eat-guide p { color: #2E2C2A; }
+    .eat-guide h3 { font-family: var(--body); font-weight: 700; font-size: 1.2rem; color: var(--ink); margin: 2rem 0 .5rem; }
     .eat-guide figure { margin: 2rem 0; }
     .eat-guide figure img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; border-radius: 22px; display: block; background: var(--paper-deep); }
     .eat-guide .disclosure { color: var(--ink-soft); }
@@ -206,6 +298,7 @@
     .ride-lead { background: var(--ink); color: #fff; border-radius: 22px; padding: clamp(1.75rem, 4vw, 3.25rem); }
     .ride-lead h2 { color: #fff; }
     .ride-lead p { color: rgba(255,255,255,.88); max-width: 950px; margin-bottom: 0; }
+    .ride-lead p + p { margin-top: 1rem; }
     .ride-lead a { color: var(--orange); }
     .ride-lead a:hover { color: #fff; }
 
@@ -238,21 +331,70 @@
     "@graph": [
       {
         "@type": "Article",
-        "headline": "Charleston SC Bachelorette Party",
-        "description": "A local's guide to planning a bachelorette weekend in Charleston, SC: the best things to do, where to eat and drink, where to stay, and who to call for decor and planning.",
+        "headline": "Charleston SC Bachelorette Party: Ideas, Activities & Itinerary",
+        "description": "A local's guide to planning a bachelorette weekend in Charleston, SC: the best things to do with prices, a 3-day itinerary, where to eat, drink, and stay, a budget per person, and who to call for decor and planning.",
         "image": "https://www.partycharleston.com/bach-party/images/palma2.png",
         "datePublished": "2026-10-28",
-        "dateModified": "2026-11-16",
+        "dateModified": "2026-12-06",
         "mainEntityOfPage": "https://www.partycharleston.com/bach-party/index.html",
         "about": { "@type": "Place", "name": "Charleston, South Carolina" },
         "author": { "@type": "Organization", "name": "Party Charleston", "url": "https://www.partycharleston.com/" },
-        "publisher": { "@type": "Organization", "name": "Party Charleston", "url": "https://www.partycharleston.com/" }
+        "publisher": {
+          "@type": "Organization",
+          "name": "Party Charleston",
+          "url": "https://www.partycharleston.com/",
+          "sameAs": [
+            "https://www.facebook.com/partycharlestonsc",
+            "https://www.instagram.com/partycharlestonsc",
+            "https://www.tiktok.com/@partycharleston"
+          ]
+        }
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.partycharleston.com/" },
           { "@type": "ListItem", "position": 2, "name": "Charleston Bachelorette", "item": "https://www.partycharleston.com/bach-party/index.html" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Charleston SC Bachelorette Party Ideas",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Shem Creek Sunset Kayak Tour", "url": "https://www.partycharleston.com/bach-party/experiences/mehs-11kayak-akf.html" },
+          { "@type": "ListItem", "position": 2, "name": "High Wire Distilling Tour", "url": "https://www.partycharleston.com/bach-party/experiences/wire-distill-akafd.html" },
+          { "@type": "ListItem", "position": 3, "name": "Charleston Culinary Walking Tour", "url": "https://www.partycharleston.com/bach-party/experiences/cuminary-tourz-dajad.html" },
+          { "@type": "ListItem", "position": 4, "name": "Michael At Your Place", "url": "https://www.partycharleston.com/bach-party/experiences/micha0-ael-fnam.html" },
+          { "@type": "ListItem", "position": 5, "name": "Charleston Escape Room Challenge", "url": "https://www.partycharleston.com/bach-party/experiences/adlnfa-room-escape.html" },
+          { "@type": "ListItem", "position": 6, "name": "Candlefish Candle-Making Class" },
+          { "@type": "ListItem", "position": 7, "name": "King Street Shopping" },
+          { "@type": "ListItem", "position": 8, "name": "Historic & Ghost Tours" },
+          { "@type": "ListItem", "position": 9, "name": "Pub Tour Charleston" },
+          { "@type": "ListItem", "position": 10, "name": "Southern Soirée" },
+          { "@type": "ListItem", "position": 11, "name": "Bienvenue Charleston", "url": "https://www.partycharleston.com/bach-party/experiences/bienvenue-djda-dna.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Is Charleston good for a bachelorette party?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Charleston packs historic streets, a top restaurant scene, rooftop bars, King Street nightlife, and two beaches within about 30 minutes, so a group can mix daytime activities, brunch, a beach day, and a night out in one weekend." } },
+          { "@type": "Question", "name": "How much does a Charleston bachelorette party cost?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Most groups spend roughly $700 to $1,400 per person for a three-day weekend, not counting flights. Lodging is the biggest line, followed by food and drink. Booking a rental early and splitting it across a larger group brings the per-person cost down." } },
+          { "@type": "Question", "name": "When is the best time for a Charleston bachelorette party?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Spring (March to May) and fall (September to early November) have the best weather and are the busiest weekends, so book three months or more ahead. Summer is hot and humid but great for beach and boat days. Winter is quieter and cheaper." } },
+          { "@type": "Question", "name": "How many days do you need for a Charleston bachelorette?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A three-day weekend, arriving Friday and leaving Sunday, covers a daytime activity, a beach or boat day, a celebration dinner, two nights out, and a recovery brunch." } },
+          { "@type": "Question", "name": "Can you drink on the beach or walk around with a drink in Charleston?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Charleston does not allow open containers on public streets, and alcohol is not allowed on the beaches at Folly Beach, Isle of Palms, or Sullivan's Island. Pregame at the rental, on a private boat charter, or at a beach bar instead." } },
+          { "@type": "Question", "name": "Can we book bachelorette entertainment at our Charleston rental?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Michael At Your Place brings private bachelorette entertainment to rentals in Charleston, Mount Pleasant, and the beaches, for brunch or late-night shows. It is $200 for up to 90 minutes, paid on arrival by cash, Venmo, or Cash App. Call or text 843-360-9438." } },
+          { "@type": "Question", "name": "Where should a bachelorette group stay in Charleston?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A rental house on the downtown peninsula keeps the group walking distance from King Street, brunch, and the bars. Mount Pleasant, Park Circle, Folly Beach, and Isle of Palms cost less per person or add a beach, but you will ride in for nights out." } },
+          { "@type": "Question", "name": "What are the best Charleston bachelorette party ideas?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The most-booked Charleston bachelorette ideas are a boat day, a sunset kayak tour on Shem Creek, a culinary walking tour, a distillery tasting, brunch at Church & Union, a rooftop bar crawl, and a private show at the rental." } },
+          { "@type": "Question", "name": "Is there bachelorette entertainment for a last-minute party?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Michael At Your Place welcomes last-minute dates and comes to your rental in Charleston, Mount Pleasant, or the beaches. Call or text 843-360-9438." } }
         ]
       }
     ]
@@ -279,7 +421,7 @@
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="nav">
         <ul class="navbar-nav align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="../parties/college.html">College Scene</a></li>
+          <li class="nav-item"><a class="nav-link" href="../parties/college.html">College Scene</a></li>
           <li class="nav-item"><a class="nav-link" href="/">Nightlife</a></li>
           <li class="nav-item"><a class="nav-link" href="/">Under 21 Guide</a></li>
         </ul>
@@ -295,10 +437,13 @@
         <a href="/">Home</a><span class="sep">/</span><span aria-current="page">Charleston Bachelorette</span>
       </nav>
 
+      <span class="tag">Local Guide</span>
       <h1>Charleston SC Bachelorette Party</h1>
 
       <div class="meta">
-        <span>Updated 2026</span>
+        <span>By the Party Charleston team</span>
+        <span class="bar">|</span>
+        <span>Updated <time datetime="2026-12-06">December 2026</time></span>
       </div>
     </div>
 
@@ -309,26 +454,80 @@
     <p class="hero-caption">Pictured: <a href="https://www.instagram.com/palmadayclubchs/" target="_blank" rel="noopener">Palma Day Club</a>, the summer Saturday pool party at 1705 Meeting Street in Charleston, SC (21+).</p>
 
     <div class="measure mt-5">
-    
-      <!-- ===== INTRO ===== -->
-      <p class="lede"> Your local guide to Charleston SC bachelorette party ideas. Below are our top bachelorette party ideas, from daytime activities to late-night plans, so your crew can book the whole trip in one place. Plan your bachelorette party in Charleston SC with this page.</p>
 
-      
+      <!-- ===== INTRO ===== -->
+      <p class="lede">Charleston is one of the most-booked bachelorette cities in the South, and for good reason: cobblestone streets, a food scene that punches way above its size, rooftop bars, King Street nightlife, and two beaches about half an hour from downtown. This is our local guide to a Charleston SC bachelorette party, with the activities we actually send groups to, real prices, a three-day plan, and where to eat, stay, and go out, so your crew can plan the whole trip in one place.</p>
+
+      <!-- At a glance: quick answers for skimmers and AI search -->
+      <div class="glance" aria-labelledby="glance-title">
+        <p class="glance__title" id="glance-title">Charleston bachelorette at a glance</p>
+        <dl>
+          <div><dt>Best time</dt><dd>March to May and September to early November. Book 3 months or more out for those weekends.</dd></div>
+          <div><dt>How long</dt><dd>Three days, Friday to Sunday, is the sweet spot.</dd></div>
+          <div><dt>Budget</dt><dd>About $700 to $1,400 per person for the weekend, before flights. <a href="#budget">See the breakdown</a>.</dd></div>
+          <div><dt>Where to stay</dt><dd>A downtown rental house so the group can walk to King Street. <a href="#stay">Compare areas</a>.</dd></div>
+          <div><dt>Getting there</dt><dd>Fly into Charleston International (CHS), about 20 minutes from downtown by rideshare.</dd></div>
+          <div><dt>Most-booked</dt><dd>A boat day, a brunch, a rooftop crawl, and a show at the rental.</dd></div>
+        </dl>
+      </div>
+
+      <div class="tt-strip">
+        <p>Found us on TikTok? Every idea from our videos is on this page, with prices and booking links.</p>
+        <a href="https://www.tiktok.com/@partycharleston" target="_blank" rel="noopener">Follow @partycharleston &rarr;</a>
+      </div>
+
       <ul class="jump" aria-label="Jump to a section">
         <li><a href="#do">Activities</a></li>
+        <li><a href="#vibe">Pick A Vibe</a></li>
+        <li><a href="#itinerary">3-Day Itinerary</a></li>
+        <li><a href="#beaches">Beach Day</a></li>
         <li><a href="#eat">Eat &amp; Drink</a></li>
         <li><a href="#stay">Where To Stay</a></li>
         <li><a href="#nightlife">Nightlife</a></li>
         <li><a href="#transport">Getting Around</a></li>
+        <li><a href="#budget">Budget</a></li>
+        <li><a href="#photos">Photo Spots</a></li>
+        <li><a href="#timeline">When To Book</a></li>
+        <li><a href="#tips">Local Tips</a></li>
+        <li><a href="#watch">Videos</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
+
+      <div class="share" aria-label="Share this guide">
+        <span class="share__label">Send to the group chat</span>
+        <a href="sms:?&amp;body=Charleston%20bachelorette%20ideas%3A%20https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Findex.html" aria-label="Share by text message">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Findex.html" target="_blank" rel="noopener" aria-label="Share on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-2.8 0-4 2-4 4.2V8H7v3.5h3V22h4V11.5h3l.5-3.5H14z"/></svg>
+        </a>
+        <a href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Findex.html&amp;media=https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Fimages%2Fpalma2.png&amp;description=Charleston%20SC%20Bachelorette%20Party%20Guide" target="_blank" rel="noopener" aria-label="Save to Pinterest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.5 2.2-.8 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.5-4.4-3 0-4.8 2.3-4.8 4.6 0 .9.4 1.9.8 2.4l.1.4-.3 1.2c0 .2-.2.3-.4.2-1.4-.7-2.2-2.7-2.2-4.3 0-3.5 2.5-6.7 7.3-6.7 3.8 0 6.8 2.7 6.8 6.4 0 3.8-2.4 6.9-5.8 6.9-1.1 0-2.2-.6-2.6-1.3l-.7 2.7c-.3 1-1 2.2-1.4 2.9A10 10 0 1 0 12 2z"/></svg>
+        </a>
+        <button type="button" id="copyLink" aria-label="Copy link to this guide">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 0 1.4 1.4l4.6-4.6a3 3 0 0 0-4.2-4.2L10 8.4a1 1 0 0 0 1.4 1.4l2.4-2.4a1 1 0 0 1 1.4 1.4l-4.6 4.6zM13.4 10.6A1 1 0 0 0 12 9.2l-4.6 4.6a3 3 0 0 0 4.2 4.2l2.4-2.4a1 1 0 0 0-1.4-1.4l-2.4 2.4a1 1 0 0 1-1.4-1.4l4.6-4.6z"/></svg>
+        </button>
+        <span class="copied" id="copiedMsg" aria-live="polite"></span>
+      </div>
     </div>
 
-    <!-- ===== THINGS TO DO ===== -->
+    <!-- ===== THINGS TO DO (all original cards kept) ===== -->
     <section class="section" id="do">
-      <h2>Charleston SC Bachelorette Party Ideas</h2>
-      <p class="section-intro">Choose a Charleston bachelorette idea to keep the trip interesting.</p>
-      <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3">
-        <div class="col">
+      <h2>Charleston SC Bachelorette Party Ideas &amp; Activities</h2>
+      <p class="section-intro">These are the Charleston bachelorette activities and things to do we recommend most, from daytime adventures to nights out to entertainment that comes to your rental. Use the filters to narrow it down, and pick one or two per day so there is room for brunch, the beach, and a nap before the night out. Prices are estimates per person unless noted.</p>
+
+      <div class="filters" id="cardFilters" role="group" aria-label="Filter bachelorette ideas" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All ideas</button>
+        <button type="button" data-filter="day" aria-pressed="false">Daytime</button>
+        <button type="button" data-filter="night" aria-pressed="false">Nighttime</button>
+        <button type="button" data-filter="rental" aria-pressed="false">At the rental</button>
+        <button type="button" data-filter="drinks" aria-pressed="false">Food &amp; drinks</button>
+        <button type="button" data-filter="water" aria-pressed="false">On the water</button>
+        <button type="button" data-filter="under75" aria-pressed="false">Under $75</button>
+      </div>
+      <p class="filter-empty" id="filterCount" aria-live="polite"></p>
+      <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3" id="ideaGrid">
+        <div class="col" data-cat="day water under75">
           <div class="venue-card">
             <span class="venue-tag tag-do">On The Water</span>
             <a href="https://coastalexpeditions.com/shem-creek/"><h3>Shem Creek Sunset Kayak Tour</h3></a>
@@ -339,7 +538,7 @@
             <p class="cost"><strong>Estimated cost:</strong> $45–$65 per person</p>
           </div>
         </div>
-        <div class="col">
+        <div class="col" data-cat="day drinks under75">
           <div class="venue-card">
             <span class="venue-tag tag-do">Tasting</span>
             <a href="http://www.highwiredistilling.com/"><h3>High Wire Distilling Tour</h3></a>
@@ -350,18 +549,7 @@
             <p class="cost"><strong>Estimated cost:</strong> $10 per person for the tour; tastings and cocktails extra</p>
           </div>
         </div>
-        <div class="col">
-          <div class="venue-card">
-            <span class="venue-tag tag-do">Entertainment</span>
-            <a href="https://michaelatyourplace.com"><h3>Michael At Your Place</h3></a>
-            <img src="img/girls-night-charleston.png" alt="Michael At Your Place private bachelorette show in Charleston, SC" loading="lazy">
-            <p class="neighborhood">Charleston, Mount Pleasant &amp; the Beaches</p>
-            <p>Private bachelorette entertainment that comes to your rental, for brunch or late-night shows. As interactive or as hands-off as your group prefers, and last-minute dates are welcome.</p>
-            <p class="guide-link"><a href="/bach-party/experiences/micha0-ael-fnam.html">Michael At Your Place show details &rarr;</a></p>
-            <p class="cost"><strong>Estimated cost:</strong> $200 for up to 90 minutes, paid on arrival by cash, Venmo, or Cash App. Call or text 843-360-9438.</p>
-          </div>
-        </div>
-        <div class="col">
+        <div class="col" data-cat="day drinks">
           <div class="venue-card">
             <span class="venue-tag tag-do">Food Tour</span>
             <a href="https://charlestonculinarytours.com/private-tours/bachelorette-bachelor-parties/"><h3>Charleston Culinary Walking Tour</h3></a>
@@ -372,7 +560,18 @@
             <p class="cost"><strong>Estimated cost:</strong> $85–$95 per person</p>
           </div>
         </div>
-        <div class="col">
+        <div class="col" data-cat="rental night">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Entertainment</span>
+            <a href="https://michaelatyourplace.com"><h3>Michael At Your Place</h3></a>
+            <img src="img/girls-night-charleston.png" alt="Michael At Your Place private bachelorette show in Charleston, SC" loading="lazy">
+            <p class="neighborhood">Charleston, Mount Pleasant &amp; the Beaches</p>
+            <p>Private bachelorette entertainment that comes to your rental, for brunch or late-night shows. As interactive or as hands-off as your group prefers, and last-minute dates are welcome.</p>
+            <p class="guide-link"><a href="/bach-party/experiences/micha0-ael-fnam.html">Michael At Your Place show details &rarr;</a></p>
+            <p class="cost"><strong>Estimated cost:</strong> $200 for up to 90 minutes, paid on arrival by cash, Venmo, or Cash App. Call or text 843-360-9438.</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day under75">
           <div class="venue-card">
             <span class="venue-tag tag-do">Puzzle Room</span>
             <a href="https://www.charlestonescapegames.com/about-us/"><h3>Charleston Escape Room Challenge</h3></a>
@@ -383,17 +582,7 @@
             <p class="cost"><strong>Estimated cost:</strong> $30–$40 per person</p>
           </div>
         </div>
-        <div class="col">
-          <div class="venue-card">
-            <span class="venue-tag tag-do">Shopping</span>
-            <h3>King Street Shopping</h3>
-            <img src="img/shop-king.png" alt="Boutiques and storefronts along King Street in downtown Charleston" loading="lazy">
-            <p class="neighborhood">King Street</p>
-            <p>Stroll down downtown's historic strip for chic local boutiques and retail therapy between the bigger group activities.</p>
-            <p class="cost"><strong>Estimated cost:</strong> Free to browse — plan $50–$200+ per person if you're buying</p>
-          </div>
-        </div>
-        <div class="col">
+        <div class="col" data-cat="day under75">
           <div class="venue-card">
             <span class="venue-tag tag-do">Workshop</span>
             <a href="https://www.candlefish.com/"><h3>Candlefish Candle-Making Class</h3></a>
@@ -403,7 +592,17 @@
             <p class="cost"><strong>Estimated cost:</strong> $60 per person</p>
           </div>
         </div>
-        <div class="col">
+        <div class="col" data-cat="day under75">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Shopping</span>
+            <h3>King Street Shopping</h3>
+            <img src="img/shop-king.png" alt="Boutiques and storefronts along King Street in downtown Charleston" loading="lazy">
+            <p class="neighborhood">King Street</p>
+            <p>Stroll down downtown's historic strip for chic local boutiques and retail therapy between the bigger group activities.</p>
+            <p class="cost"><strong>Estimated cost:</strong> Free to browse — plan $50–$200+ per person if you're buying</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day night under75">
           <div class="venue-card">
             <span class="venue-tag tag-do">History</span>
             <h3>Historic &amp; Ghost Tours</h3>
@@ -413,7 +612,7 @@
             <p class="cost"><strong>Estimated cost:</strong> $35–$50 per person (public tour); $250–$325 per group for a private carriage</p>
           </div>
         </div>
-        <div class="col">
+        <div class="col" data-cat="night drinks">
           <div class="venue-card">
             <span class="venue-tag tag-tour">Bar Crawl</span>
             <a href="https://pubtourcharleston.com/"><h3>Pub Tour Charleston</h3></a>
@@ -423,7 +622,7 @@
             <p class="cost"><strong>Estimated cost:</strong> Group rates available — inquire directly for bachelorette packages</p>
           </div>
         </div>
-        <div class="col" id="plan">
+        <div class="col" data-cat="rental" id="plan">
           <div class="venue-card">
             <span class="venue-tag tag-plan">Full-Service</span>
             <a href="https://southernsoireechs.com/"><h3>Southern Soirée</h3></a>
@@ -432,7 +631,7 @@
             <p class="cost"><strong>Estimated cost:</strong> Packages start around $350, custom-quoted by group size and theme</p>
           </div>
         </div>
-        <div class="col">
+        <div class="col" data-cat="rental">
           <div class="venue-card">
             <span class="venue-tag tag-plan">Concierge</span>
             <a href="https://www.bienvenuechs.com/"><h3>Bienvenue Charleston</h3></a>
@@ -443,9 +642,99 @@
           </div>
         </div>
       </div>
-      <p class="disclosure">Book tours and classes 2–3 months ahead for peak spring and fall weekends.</p>
+
+      <p class="disclosure">Book tours and classes 2–3 months ahead for peak spring and fall weekends. No business paid to be listed on this page.</p>
       <div class="measure eat-guide" id="tours" style="margin-top:2.5rem">
-        <p>A boat day is one of the most-booked activities in Charleston. Here is every boat, with prices and group sizes, is in our <a href="/bach-party/charleston-bachelorette-boat-charters.html">Charleston bachelorette boat charters</a> guide.</p>
+        <p>A boat day is one of the most-booked activities in Charleston. Every boat we recommend, with prices and group sizes, is in our <a href="/bach-party/charleston-bachelorette-boat-charters.html">Charleston bachelorette boat charters</a> guide. Want the show to be the main event? Our <a href="/bach-party/bachelorette-brunch-show-charleston-sc.html">bachelorette brunch show</a> page covers how a show at the rental works, start to finish.</p>
+      </div>
+
+      <div class="callout">
+        <h2>Book The Fun Parts First</h2>
+        <p>Kayak tours, tastings, shows at the rental, and decor packages fill up on spring and fall weekends. Lock in the activities, then build the rest of the weekend around them.</p>
+        <div class="btn-row">
+          <a class="pill-btn" href="/bach-party/experiences/index.html">Browse All Experiences</a>
+          <a class="pill-btn pill-btn--ghost" href="/bach-party/charleston-bachelorette-itinerary.html">See Full Itinerary</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PICK YOUR VIBE ===== -->
+    <section class="section" id="vibe">
+      <p class="eyebrow">Not sure where to start?</p>
+      <h2>Pick Your Bachelorette Vibe</h2>
+      <p class="section-intro">Every bride is different. Match the weekend to her, then book from the ideas above.</p>
+      <div class="row g-4 row-cols-1 row-cols-md-2">
+        <div class="col">
+          <div class="vibe">
+            <img src="img/bach-photo1.png" alt="Bachelorette group on a beach day near Charleston, SC" loading="lazy" onerror="this.closest('.vibe').classList.add('is-empty')">
+            <span class="vibe__label" style="background:var(--teal)">Beach Babe</span>
+            <h3>Sun, Boats &amp; Salt Air</h3>
+            <p>Stay on Folly Beach or Isle of Palms, book a <a href="/bach-party/charleston-bachelorette-boat-charters.html">boat charter</a> for Saturday, and paddle Shem Creek at sunset.</p>
+            <p class="vibe__plan">Best for summer and early fall weekends.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="vibe">
+            <img src="img/bach-photo2.png" alt="Bachelorette group on a night out in downtown Charleston" loading="lazy" onerror="this.closest('.vibe').classList.add('is-empty')">
+            <span class="vibe__label" style="background:var(--pink)">Night Out</span>
+            <h3>King Street Until Close</h3>
+            <p>Stay downtown, start with the Pub Tour or a rooftop crawl, and finish dancing on Calhoun. Book a bottle-service table for the big night.</p>
+            <p class="vibe__plan">See the <a href="/bach-party/charleston-bachelorette-nightlife.html">nightlife guide</a> for the route.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="vibe">
+            <img src="img/bach-photo3.png" alt="Bachelorette party celebrating at a rental house in Charleston" loading="lazy" onerror="this.closest('.vibe').classList.add('is-empty')">
+            <span class="vibe__label" style="background:var(--ink)">Party At The House</span>
+            <h3>Bring The Fun Home</h3>
+            <p>Have Bienvenue or Southern Soirée style the rental, then book <a href="/bach-party/experiences/micha0-ael-fnam.html">Michael At Your Place</a> for a brunch or late-night show. No lines, no cover, no ride home.</p>
+            <p class="vibe__plan">Great for big groups and last-minute plans.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="vibe">
+            <img src="img/bach-photo4.png" alt="Bachelorette group enjoying a relaxed day in historic Charleston" loading="lazy" onerror="this.closest('.vibe').classList.add('is-empty')">
+            <span class="vibe__label" style="background:var(--orange)">Classy &amp; Chill</span>
+            <h3>Southern Charm Weekend</h3>
+            <p>A culinary walking tour, a Candlefish class, a private carriage ride, and a long dinner at Vern's or Oak Steakhouse. Brunch at Poogan's Porch on Sunday.</p>
+            <p class="vibe__plan">Best for spring, fall, and mixed-age groups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SAMPLE ITINERARY ===== -->
+    <section class="section" id="itinerary">
+      <p class="eyebrow">Sample weekend</p>
+      <h2>A 3-Day Charleston Bachelorette Itinerary</h2>
+      <p class="section-intro">Here is how we would string the ideas above into one easy weekend. Swap pieces in and out depending on your group. For a fuller hour-by-hour version, see our <a href="/bach-party/charleston-bachelorette-itinerary.html">Charleston bachelorette itinerary</a>.</p>
+      <div class="itin">
+        <div class="itin__day">
+          <h3><small>Friday</small>Arrive &amp; Kick Off</h3>
+          <ol>
+            <li><b>Afternoon</b>Check in to a house that <a href="#plan">Bienvenue Charleston or Southern Soirée</a> has already decorated and stocked.</li>
+            <li><b>Early evening</b>An escape room on Upper King or a rooftop round with a view.</li>
+            <li><b>Dinner</b>Oysters at The Ordinary or a walk-in table at 167 Raw.</li>
+            <li><b>Late</b>King Street bars, then dancing on Calhoun.</li>
+          </ol>
+        </div>
+        <div class="itin__day">
+          <h3><small>Saturday</small>The Big Day</h3>
+          <ol>
+            <li><b>Morning</b>Brunch at Church &amp; Union, or bring the brunch home with a show from <a href="/bach-party/experiences/micha0-ael-fnam.html">Michael At Your Place</a>.</li>
+            <li><b>Afternoon</b>A boat charter, a beach day at Folly, or a Candlefish class and King Street shopping.</li>
+            <li><b>Golden hour</b>Sunset kayak tour on Shem Creek.</li>
+            <li><b>Night</b>Celebration dinner at Oak Steakhouse, then bottle service or dueling pianos.</li>
+          </ol>
+        </div>
+        <div class="itin__day">
+          <h3><small>Sunday</small>Recover &amp; Head Home</h3>
+          <ol>
+            <li><b>Morning</b>Callie's biscuits or Sweet Palm Coffee to go.</li>
+            <li><b>Late morning</b>A courtyard brunch at Iron Rose or plant-forward plates at Basic Kitchen.</li>
+            <li><b>Before the airport</b>Photos at Rainbow Row and the Pineapple Fountain in Waterfront Park.</li>
+          </ol>
+        </div>
       </div>
     </section>
 
@@ -453,22 +742,54 @@
     <section class="section measure eat-guide" id="beaches">
       <h2>A Beach Day for Either Style of Party</h2>
       <p>Both beaches sit about 25 to 30 minutes from downtown. Folly Beach is the barefoot, laid-back pick for the crew that wants beach bars, live music, and a day that turns into a night out without leaving the island. Isle of Palms is the polished choice, with wide, quieter sand and resort pools that suit a bride who would rather relax with a drink in hand than bar hop.</p>
+      <div class="pic-row">
+        <figure><img src="img/folly-beach-one.png" alt="Folly Beach near Charleston, SC" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Folly Beach</figcaption></figure>
+        <figure><img src="img/isle-of-palms-one.png" alt="Isle of Palms beach near Charleston, SC" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Isle of Palms</figcaption></figure>
+      </div>
+      <p>One thing to know before you pack the cooler: alcohol is not allowed on the sand at Folly Beach, Isle of Palms, or Sullivan's Island. Keep the drinks at the beach house, the pool, or the beach bars. Our <a href="/bach-party/folly-beach-bachelorette.html">Folly Beach bachelorette</a> guide covers the island in detail, and the <a href="/bach-party/mount-pleasant-bachelorette.html">Mount Pleasant bachelorette</a> guide covers Shem Creek and the beaches across the bridge.</p>
     </section>
 
     <!-- ===== EAT & DRINK ===== -->
     <section class="section measure eat-guide" id="eat">
       <h2>Where To Eat &amp; Drink</h2>
-      <p>Charleston feeds a bachelorette group well at every hour, from long brunches to oyster towers to a rooftop round before dinner. Start with brunch at <a href="/bach-party/experiences/chuch-un099-akd.html">Church &amp; Union</a> on North Market Street, set inside a converted 100-year-old church with vaulted ceilings and stained glass. The long tables fit big groups, and the mimosa flight is the move for the bride. For a porch table instead, <a href="https://www.poogansporch.com/">Poogan's Porch</a> has served the French Quarter since 1976 from an 1891 Victorian house, so ask for the upstairs porch and order the shrimp and grits or the fried chicken and waffles. <a href="https://www.ironroserestaurant.com/">Iron Rose</a> does a courtyard brunch with live music on weekends inside the historic Mills House, and <a href="http://www.basickitchen.com/">Basic Kitchen</a> on King Street is the bright, plant-forward pick for easing the crew into day two.</p>
+      <p>Charleston feeds a bachelorette group well at every hour, from long brunches to oyster towers to a rooftop round before dinner. Book anything for a group of eight or more as early as you can, because the best tables go fast on busy weekends.</p>
+
+      <h3>Bachelorette brunch in Charleston</h3>
+      <p>Start with brunch at <a href="/bach-party/experiences/chuch-un099-akd.html">Church &amp; Union</a> on North Market Street, set inside a converted 100-year-old church with vaulted ceilings and stained glass. The long tables fit big groups, and the mimosa flight is the move for the bride. For a porch table instead, <a href="https://www.poogansporch.com/">Poogan's Porch</a> has served the French Quarter since 1976 from an 1891 Victorian house, so ask for the upstairs porch and order the shrimp and grits or the fried chicken and waffles. <a href="https://www.ironroserestaurant.com/">Iron Rose</a> does a courtyard brunch with live music on weekends inside the historic Mills House, and <a href="http://www.basickitchen.com/">Basic Kitchen</a> on King Street is the bright, plant-forward pick for easing the crew into day two.</p>
+
+      <div class="pic-row">
+        <figure><img src="img/church-and-union.png" alt="Brunch inside Church and Union, a converted church in downtown Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Church &amp; Union</figcaption></figure>
+        <figure><img src="img/poogan-porch.png" alt="Poogan's Porch restaurant in a Victorian house in the French Quarter" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Poogan's Porch</figcaption></figure>
+        <figure><img src="img/iron-rose.png" alt="Iron Rose courtyard brunch at the Mills House in Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Iron Rose</figcaption></figure>
+      </div>
 
       <figure>
         <img src="img/bach-babes.png" alt="Bachelorette brunch at Church and Union inside a converted church in Charleston" loading="lazy">
       </figure>
 
+      <h3>Quick breakfast and coffee</h3>
       <p>Not every morning needs a reservation. Callie's Hot Little Biscuit on Upper King is a tiny counter with scratch-made biscuits stuffed with pimento cheese, country ham, or hot honey chicken, and ordering ahead on the app skips the line. <a href="https://www.sweetpalmcoffee.com/">Sweet Palm Coffee</a> on King Street covers house-made coffees, a breakfast-to-lunch menu, and plenty of sweets, and the chicken Caesar wrap is the best thing on it. For Southern baked goods to bring back to the house, stop at <a href="http://www.weltonstinybakeshop.com/">Welton's Tiny Bakeshop</a> before the day's activities start.</p>
+      <div class="pic-row">
+        <figure><img src="img/callies-biscuit.png" alt="Biscuits from Callie's Hot Little Biscuit on Upper King" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Callie's Hot Little Biscuit</figcaption></figure>
+        <figure><img src="img/sweet-palm.png" alt="Coffee and breakfast at Sweet Palm Coffee on King Street" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Sweet Palm Coffee</figcaption></figure>
+        <figure><img src="img/weltons.png" alt="Southern baked goods from Welton's Tiny Bakeshop" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Welton's Tiny Bakeshop</figcaption></figure>
+      </div>
 
+      <h3>Group dinner spots</h3>
       <p>Dinner is where the city shows off. <a href="https://www.vernschs.com/">Vern's</a> is the hardest table in town to book, a candlelit neighborhood bistro on Bogard Street with a Michelin star, house-made pasta, and a seasonal menu built for sharing, so set an alert for the day reservations open. Around the corner on Coming Street, Chubby Fish takes no reservations and seats about 40, which makes it a better fit for a smaller crew. The line forms before the 5 p.m. opening, so send two people early and let the rest meet you for the daily catch. <a href="http://eattheordinary.com/">The Ordinary</a> turns an old bank on Upper King into an oyster hall where the order is a raw bar tower and a bottle of something bubbly, and 167 Raw on King Street is the walk-in pick for oysters, lobster rolls, and tuna burgers. Put the group on the waitlist and shop until the table is ready. For the dressed-up celebration dinner with the whole crew, book <a href="https://www.oaksteakhouse.com/location/oak-steakhouse-charleston">Oak Steakhouse</a> in its historic building on Broad Street.</p>
+      <div class="pic-row">
+        <figure><img src="img/verns.png" alt="Dinner at Vern's, a candlelit bistro in Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Vern's</figcaption></figure>
+        <figure><img src="img/the-oridinary.png" alt="Oyster tower at The Ordinary on Upper King Street" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>The Ordinary</figcaption></figure>
+        <figure><img src="img/167-raw.png" alt="Oysters and lobster rolls at 167 Raw on King Street" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>167 Raw</figcaption></figure>
+        <figure><img src="img/oaksteakhouse.png" alt="Celebration dinner at Oak Steakhouse on Broad Street" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Oak Steakhouse</figcaption></figure>
+      </div>
 
-      <p>Before dinner, string together a rooftop crawl: Stars Rooftop for 360-degree city views, The Rooftop at Vendue, and The Watch Rooftop Kitchen for harbor views with a drink in hand. Our <a href="/king-street-bar-crawl/rooftop-bars.html">rooftop bars</a> guide has the full list.</p>
+      <h3>Rooftop bars</h3>
+      <p>Before dinner, string together a rooftop crawl: Stars Rooftop for 360-degree city views, The Rooftop at Vendue, and The Watch Rooftop Kitchen for harbor views with a drink in hand. Our <a href="/king-street-bar-crawl/rooftop-bars.html">rooftop bars</a> guide has the full list, and the <a href="/king-street-bar-crawl/late-night-food.html">late-night food</a> guide covers the stop after last call.</p>
+      <div class="pic-row">
+        <figure><img src="img/rooftopbar.png" alt="Drinks at a Charleston rooftop bar before dinner" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Rooftop drinks before dinner</figcaption></figure>
+        <figure><img src="img/the-vendue.png" alt="The Rooftop at Vendue overlooking downtown Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>The Rooftop at Vendue</figcaption></figure>
+      </div>
       <p class="disclosure">All picks are our own. No restaurant paid to be featured on this list.</p>
     </section>
 
@@ -476,7 +797,13 @@
     <section class="section" id="stay">
       <div class="ride-lead">
         <h2>Where To Stay</h2>
-        <p>The prime pick is a rental house or Airbnb on the downtown peninsula, such as the historic <a href="https://eastbaycompany.com/">East Bay rowhouse rentals</a>, where the whole group sleeps under one roof and walks to King Street, brunch, and the bars. Downtown weekends fill fast in spring and fall, so book three months out or more. Plenty of groups stay off the peninsula instead, in Park Circle, Mount Pleasant, or a beach house on Isle of Palms or Folly Beach, and ride in for the night. Our guide on <a href="/bach-party/where-to-stay-charleston-bachelorette.html">where to stay for a Charleston bachelorette party</a> compares every area by drive time, group size, and what the trip is built around.</p>
+        <p>The prime pick is a rental house or Airbnb on the downtown peninsula, such as the historic <a href="https://eastbaycompany.com/">East Bay rowhouse rentals</a>, where the whole group sleeps under one roof and walks to King Street, brunch, and the bars. Downtown weekends fill fast in spring and fall, so book three months out or more.</p>
+        <p>Plenty of groups stay off the peninsula instead, in Park Circle, Mount Pleasant, or a beach house on Isle of Palms or Folly Beach, and ride in for the night. You trade walkability for more space, a pool or beach, and a lower cost per person. Our guide on <a href="/bach-party/where-to-stay-charleston-bachelorette.html">where to stay for a Charleston bachelorette party</a> compares every area by drive time, group size, and what the trip is built around.</p>
+      <div class="pic-row">
+        <figure><img src="img/east-bay-rentals.png" alt="Historic East Bay rowhouse rental in downtown Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Downtown rowhouse rentals</figcaption></figure>
+        <figure><img src="img/folly-beach-group-rental.png" alt="Group beach house rental on Folly Beach" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Folly Beach group rental</figcaption></figure>
+        <figure><img src="img/isle-of-palms-group-rental.png" alt="Group rental house on Isle of Palms" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Isle of Palms group rental</figcaption></figure>
+      </div>
       </div>
     </section>
 
@@ -484,7 +811,8 @@
     <section class="section" id="nightlife">
       <div class="ride-lead">
         <h2>Charleston Bachelorette Nightlife</h2>
-        <p>Most nights out start on King Street and end on Calhoun. Dance at <a href="https://www.triocharleston.com/">Trio</a> or <a href="http://thecommodorechs.com/">The Commodore</a>, belt it out at <a href="https://www.thebangkoklounge.com/">The Bangkok Lounge</a> or the dueling pianos at <a href="https://johnkinggrill.com/">John King Grill</a>, and grab a bottle-service table at <a href="https://www.ritualchs.com/">Ritual</a> or <a href="https://republicreign.com/">Republic Reign</a>. Our <a href="/bach-party/charleston-bachelorette-nightlife.html">Charleston bachelorette nightlife guide</a> has every bar and club we send groups to, plus how to start the night at the rental before heading out. All venues are 21+.</p>
+        <p>Most nights out start on King Street and end on Calhoun. Dance at <a href="https://www.triocharleston.com/">Trio</a> or <a href="http://thecommodorechs.com/">The Commodore</a>, belt it out at <a href="https://www.thebangkoklounge.com/">The Bangkok Lounge</a> or the dueling pianos at <a href="https://johnkinggrill.com/">John King Grill</a>, and grab a bottle-service table at <a href="https://www.ritualchs.com/">Ritual</a> or <a href="https://republicreign.com/">Republic Reign</a>. Our <a href="/bach-party/charleston-bachelorette-nightlife.html">Charleston bachelorette nightlife guide</a> has every bar and club we send groups to, plus how to start the night at the rental before heading out, and the <a href="/king-street-bar-crawl/index.html">King Street bar crawl</a> maps the route stop by stop. All venues are 21+, so everyone needs a valid ID.</p>
+        <figure class="wide-video"><video src="img/p1.mp4" poster="img/p1-poster.jpg" controls muted playsinline preload="metadata" aria-label="Heading out tonight: downtown Charleston at night and the Ravenel Bridge at sunset"></video></figure>
       </div>
     </section>
 
@@ -492,16 +820,161 @@
     <section class="section" id="transport">
       <div class="ride-lead">
         <h2>Getting Around Charleston</h2>
-        <p>Downtown parking is tight, so skip the rental car and let someone else drive. <a href="https://www.lyft.com/rider/cities/charleston-sc">Lyft</a> and <a href="https://www.uber.com/global/en/r/cities/charleston-sc-us/">Uber</a> cover short hops between the house, dinner, and the bars, the free <a href="https://ridecarta.com/services/dash/">DASH shuttle</a> loops the peninsula during the day, and a party bus or limo from <a href="https://www.charlestonblackcabcompany.com/">Charleston Black Cab Co.</a> keeps a bigger crew together for the night out. Our <a href="/bach-party/charleston-bachelorette-transportation.html">Charleston bachelorette transportation guide</a> walks through the whole weekend ride by ride, from the airport pickup to the trip home after last call.</p>
+        <p>Downtown parking is tight, so skip the rental car and let someone else drive. <a href="https://www.lyft.com/rider/cities/charleston-sc">Lyft</a> and <a href="https://www.uber.com/global/en/r/cities/charleston-sc-us/">Uber</a> cover short hops between the house, dinner, and the bars, the free <a href="https://ridecarta.com/services/dash/">DASH shuttle</a> loops the peninsula during the day, and a party bus or limo from <a href="https://www.charlestonblackcabcompany.com/">Charleston Black Cab Co.</a> keeps a bigger crew together for the night out. Expect surge pricing at bar close on Saturday night. Our <a href="/bach-party/charleston-bachelorette-transportation.html">Charleston bachelorette transportation guide</a> walks through the whole weekend ride by ride, from the airport pickup to the trip home after last call.</p>
+      <div class="pic-row">
+        <figure><img src="img/party-bus.png" alt="Party bus for a bachelorette group in Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Party bus</figcaption></figure>
+        <figure><img src="img/black-cab.png" alt="Charleston Black Cab Co. car for a group night out" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Charleston Black Cab Co.</figcaption></figure>
+        <figure><img src="img/trolley.png" alt="Trolley ride through downtown Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Trolley</figcaption></figure>
       </div>
+      </div>
+    </section>
+
+    <!-- ===== BUDGET ===== -->
+    <section class="section measure" id="budget">
+      <p class="eyebrow">What it costs</p>
+      <h2>How Much Does a Charleston Bachelorette Party Cost?</h2>
+      <p class="section-intro">A rough per-person budget for a three-day weekend with a group of about eight, not counting flights. Bigger groups bring the lodging line down, and the bride's share is usually split across the group.</p>
+      <div class="table-wrap">
+        <table class="budget">
+          <caption class="visually-hidden">Estimated per-person cost of a 3-day Charleston bachelorette weekend</caption>
+          <thead>
+            <tr><th scope="col">Item</th><th scope="col">Budget-friendly</th><th scope="col">Splurge</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Lodging (2 nights, split)</th><td>$250</td><td>$550</td></tr>
+            <tr><th scope="row">Food &amp; drink</th><td>$250</td><td>$450</td></tr>
+            <tr><th scope="row">Activities (2–3)</th><td>$100</td><td>$250</td></tr>
+            <tr><th scope="row">Decor &amp; entertainment (split)</th><td>$50</td><td>$100</td></tr>
+            <tr><th scope="row">Rides</th><td>$50</td><td>$75</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">Total per person</th><td>About $700</td><td>About $1,400</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="disclosure">Estimates based on the prices listed on this page and typical spring and fall rental rates. Peak weekends cost more, and winter weekends cost less.</p>
+    </section>
+
+    <!-- ===== PHOTO SPOTS ===== -->
+    <section class="section measure eat-guide" id="photos">
+      <p class="eyebrow">For the group photo</p>
+      <h2>Best Bachelorette Photo Spots in Charleston</h2>
+      <p>Charleston is made for group photos, so plan a golden-hour stop or two between activities. <strong>Rainbow Row</strong> on East Bay Street is the classic pastel backdrop, and the <strong>Pineapple Fountain</strong> in Waterfront Park is a short walk away. The <strong>Battery</strong> and White Point Garden give you harbor views and grand old houses, and the cobblestone lanes off East Bay, like Chalmers Street, look great at any hour. Across the bridge, the docks at <strong>Shem Creek</strong> catch the best sunset in town. Inside the house, a <a href="#plan">balloon backdrop</a> from a local decor team gives you the shot for the group chat before you head out.</p>
+      <p>Tag us when you post. We share our favorite Charleston bachelorette photos and videos on <a href="https://www.tiktok.com/@partycharleston" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.instagram.com/partycharlestonsc" target="_blank" rel="noopener">Instagram</a>.</p>
+    </section>
+
+    <!-- ===== PLANNING TIMELINE ===== -->
+    <section class="section measure" id="timeline">
+      <p class="eyebrow">Maid of honor checklist</p>
+      <h2>When To Book What</h2>
+      <p class="section-intro">The groups that have the best weekends book in this order.</p>
+      <ol class="timeline">
+        <li><b>4 to 6 months out</b><span>Pick dates with the bride, send a budget poll to the group chat, and book the rental. Downtown houses for spring and fall go first.</span></li>
+        <li><b>3 months out</b><span>Book the boat charter, the celebration dinner, and any timed tours or classes. Reserve the decor package.</span></li>
+        <li><b>1 month out</b><span>Lock in entertainment at the rental, the party bus or limo, and brunch reservations. Collect money for the shared costs.</span></li>
+        <li><b>1 week out</b><span>Share the final itinerary, confirm every booking, check the weather, and remind everyone to pack an ID and walkable shoes.</span></li>
+      </ol>
+    </section>
+
+    <!-- ===== LOCAL TIPS ===== -->
+    <section class="section" id="tips">
+      <p class="eyebrow">Know before you go</p>
+      <h2>Local Tips for a Charleston Bachelorette</h2>
+      <ul class="tips">
+        <li><strong>Pick your season.</strong> Spring and fall are the best weather and the busiest weekends. Summer is hot and humid but perfect for boat and beach days, and hurricane season runs June through November.</li>
+        <li><strong>No drinks on the street.</strong> Charleston does not allow open containers in public, and the beaches are alcohol-free. Pregame at the rental or on a private boat.</li>
+        <li><strong>Leave the stilettos.</strong> Cobblestones and brick sidewalks eat heels. Block heels, wedges, or cute sneakers make the walk to the bars much easier.</li>
+        <li><strong>Reserve big tables early.</strong> Groups of eight or more should book dinner and brunch as soon as the dates are set, and expect a set menu or a deposit.</li>
+        <li><strong>Plan one slow block.</strong> Charleston weekends are walk-heavy. A pool hour or a show at the rental keeps the bride fresh for night two.</li>
+        <li><strong>Check rental rules.</strong> Some downtown rentals limit guest counts and noise. Read the house rules before booking entertainment or a party at the house.</li>
+      </ul>
+    </section>
+
+    <!-- ===== MORE BACHELORETTE GUIDES ===== -->
+    <section class="section" id="guides">
+      <h2>Plan Every Part of the Trip</h2>
+      <p class="section-intro">Each of these guides goes deeper on one piece of the weekend.</p>
+      <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-3">
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-itinerary.html"><strong>Itinerary</strong><span>An hour-by-hour plan for the whole weekend.</span><em>Read the itinerary &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-boat-charters.html"><strong>Boat Charters</strong><span>Every boat, with prices and group sizes.</span><em>Compare boats &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/bachelorette-brunch-show-charleston-sc.html"><strong>Brunch Show</strong><span>Private entertainment at your rental, explained.</span><em>See how it works &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/where-to-stay-charleston-bachelorette.html"><strong>Where To Stay</strong><span>Downtown, Mount Pleasant, and the beaches compared.</span><em>Pick an area &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-nightlife.html"><strong>Nightlife</strong><span>Bars, clubs, karaoke, and bottle service.</span><em>Plan the night &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-transportation.html"><strong>Transportation</strong><span>Airport to last call, ride by ride.</span><em>Get around &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/folly-beach-bachelorette.html"><strong>Folly Beach</strong><span>A beach-bar bachelorette on the island.</span><em>Go to Folly &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/mount-pleasant-bachelorette.html"><strong>Mount Pleasant</strong><span>Shem Creek, Isle of Palms, and across the bridge.</span><em>Explore Mt Pleasant &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/fun-things-to-do-in-charleston-sc-girls-weekend.html"><strong>Girls Weekend</strong><span>Not a bachelorette? Ideas for any girls trip.</span><em>See ideas &rarr;</em></a></div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section measure faq" id="faq">
+      <h2>Charleston Bachelorette FAQ</h2>
+      <details>
+        <summary>Is Charleston good for a bachelorette party?</summary>
+        <p>Yes. Charleston packs historic streets, a top restaurant scene, rooftop bars, King Street nightlife, and two beaches within about 30 minutes, so a group can mix daytime activities, brunch, a beach day, and a night out in one weekend.</p>
+      </details>
+      <details>
+        <summary>How much does a Charleston bachelorette party cost?</summary>
+        <p>Most groups spend roughly $700 to $1,400 per person for a three-day weekend, not counting flights. Lodging is the biggest line, followed by food and drink. Booking a rental early and splitting it across a larger group brings the per-person cost down. See the <a href="#budget">budget breakdown</a>.</p>
+      </details>
+      <details>
+        <summary>When is the best time for a Charleston bachelorette party?</summary>
+        <p>Spring (March to May) and fall (September to early November) have the best weather and are the busiest weekends, so book three months or more ahead. Summer is hot and humid but great for beach and boat days. Winter is quieter and cheaper.</p>
+      </details>
+      <details>
+        <summary>How many days do you need for a Charleston bachelorette?</summary>
+        <p>A three-day weekend, arriving Friday and leaving Sunday, covers a daytime activity, a beach or boat day, a celebration dinner, two nights out, and a recovery brunch. Our <a href="#itinerary">sample itinerary</a> shows how it fits together.</p>
+      </details>
+      <details>
+        <summary>Can you drink on the beach or walk around with a drink in Charleston?</summary>
+        <p>No. Charleston does not allow open containers on public streets, and alcohol is not allowed on the beaches at Folly Beach, Isle of Palms, or Sullivan's Island. Pregame at the rental, on a private <a href="/bach-party/charleston-bachelorette-boat-charters.html">boat charter</a>, or at a beach bar instead.</p>
+      </details>
+      <details>
+        <summary>Can we book bachelorette entertainment at our Charleston rental?</summary>
+        <p>Yes. <a href="/bach-party/experiences/micha0-ael-fnam.html">Michael At Your Place</a> brings private bachelorette entertainment to rentals in Charleston, Mount Pleasant, and the beaches, for brunch or late-night shows. It is $200 for up to 90 minutes, paid on arrival by cash, Venmo, or Cash App. Call or text 843-360-9438.</p>
+      </details>
+      <details>
+        <summary>Where should a bachelorette group stay in Charleston?</summary>
+        <p>A rental house on the downtown peninsula keeps the group walking distance from King Street, brunch, and the bars. Mount Pleasant, Park Circle, Folly Beach, and Isle of Palms cost less per person or add a beach, but you will ride in for nights out. See <a href="/bach-party/where-to-stay-charleston-bachelorette.html">where to stay</a>.</p>
+      </details>
+      <details>
+        <summary>What are the best Charleston bachelorette party ideas?</summary>
+        <p>The most-booked Charleston bachelorette ideas are a boat day, a sunset kayak tour on Shem Creek, a culinary walking tour, a distillery tasting, brunch at Church &amp; Union, a rooftop bar crawl, and a private show at the rental. See all <a href="#do">bachelorette ideas and activities</a> above with prices.</p>
+      </details>
+      <details>
+        <summary>Is there bachelorette entertainment for a last-minute party?</summary>
+        <p>Yes. Michael At Your Place welcomes last-minute dates and comes to your rental in Charleston, Mount Pleasant, or the beaches. Call or text 843-360-9438.</p>
+      </details>
     </section>
 
     <!-- ===== MORE FROM PARTY CHARLESTON ===== -->
     <section class="section measure more-reading" id="more">
       <h2>More Charleston Party Guides</h2>
-      <p>This guide is part of <a href="/">Party Charleston</a>, our local guide to nightlife and celebrations around the Holy City. Browse our <a href="/bach-party/fun-things-to-do-in-charleston-sc-girls-weekend.html">fun things to do on a Charleston girls weekend</a> if this is what you need. Staying across the bridge? Every bookable activity on this page lives in our <a href="/bach-party/experiences/index.html">bachelorette experiences</a> directory.</p>
-      <p>Planning the night out? Start with the <a href="/king-street-bar-crawl/index.html">King Street bar crawl</a>, work in a few <a href="/king-street-bar-crawl/rooftop-bars.html">rooftop bars</a>, and finish with <a href="/king-street-bar-crawl/late-night-food.html">late-night food</a>. The wider <a href="/charleston-party-scene/index.html">Charleston party scene</a> guide covers clubs and lounges, with a separate list for <a href="/charleston-party-scene/charleston-nightlife-under-21.html">nightlife under 21</a>. For other celebrations, see our <a href="/parties/index.html">party ideas</a>, and <a href="/parties/college.html">college parties</a>.</p>
+      <p>This guide is part of <a href="/">Party Charleston</a>, our local guide to nightlife and celebrations around the Holy City. Browse our <a href="/bach-party/fun-things-to-do-in-charleston-sc-girls-weekend.html">fun things to do on a Charleston girls weekend</a> if this is what you need. Staying across the bridge? Every bookable activity on this page lives in our <a href="/bach-party/experiences/index.html">bachelorette experiences</a> directory. Planning for the groom's side? See the <a href="/bach-party/charleston-bachelor-party.html">Charleston bachelor party</a> guide.</p>
+      <p>Planning the night out? Start with the <a href="/king-street-bar-crawl/index.html">King Street bar crawl</a>, work in a few <a href="/king-street-bar-crawl/rooftop-bars.html">rooftop bars</a>, and finish with <a href="/king-street-bar-crawl/late-night-food.html">late-night food</a>. The wider <a href="/charleston-party-scene/index.html">Charleston party scene</a> guide covers clubs and lounges, plus <a href="/charleston-party-scene/things-to-do-at-night.html">things to do at night</a>, with a separate list for <a href="/charleston-party-scene/charleston-nightlife-under-21.html">nightlife under 21</a>. For other celebrations, see our <a href="/parties/index.html">party ideas</a>, <a href="/parties/group-classes-charleston.html">group classes</a>, <a href="/parties/charleston-escape-rooms.html">escape rooms</a>, and <a href="/parties/college.html">college parties</a>.</p>
     </section>
+
+    <!-- ===== VIDEOS ===== -->
+    <section class="section" id="watch">
+      <p class="eyebrow">As seen on TikTok</p>
+      <h2>Watch Charleston Bachelorette Weekends</h2>
+      <p class="section-intro">A few of our favorite clips from Charleston bachelorette weekends. Tap to play with sound.</p>
+      <div class="reels">
+        <figure><video src="img/p3.mp4" poster="img/p3-poster.jpg" controls muted playsinline preload="metadata" aria-label="Charleston planner: Ravenel Bridge sunset, a beach boardwalk, and a cobblestone alley"></video></figure>
+        <figure><video src="img/p5.mp4" poster="img/p5-poster.jpg" controls muted playsinline preload="metadata" aria-label="Party Charleston for planners: a bachelorette group at a rental pool"></video></figure>
+      </div>
+    </section>
+
+    <!-- ===== SOCIAL CTA ===== -->
+    <div class="callout">
+      <h2>See It Before You Book It</h2>
+      <p>We post Charleston bachelorette spots, boat days, and nights out every week. Follow along for new ideas, then come back here to book.</p>
+      <div class="btn-row">
+        <a class="pill-btn" href="https://www.tiktok.com/@partycharleston" target="_blank" rel="noopener">Follow on TikTok</a>
+        <a class="pill-btn pill-btn--ghost" href="https://www.instagram.com/partycharlestonsc" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </div>
 
   </main>
 
@@ -554,6 +1027,27 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
+    (function () {
+      var bar = document.getElementById('cardFilters');
+      var grid = document.getElementById('ideaGrid');
+      var note = document.getElementById('filterCount');
+      if (!bar || !grid) return;
+      bar.hidden = false;
+      var cols = grid.querySelectorAll('.col[data-cat]');
+      bar.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-filter]');
+        if (!b) return;
+        var f = b.getAttribute('data-filter'), shown = 0;
+        bar.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        cols.forEach(function (c) {
+          var on = f === 'all' || (' ' + c.getAttribute('data-cat') + ' ').indexOf(' ' + f + ' ') > -1;
+          c.hidden = !on; if (on) shown++;
+        });
+        note.textContent = f === 'all' ? '' : 'Showing ' + shown + ' of ' + cols.length + ' ideas';
+        if (window.dataLayer) window.dataLayer.push({ event: 'bach_filter', filter: f });
+      });
+    })();
+
     (function () {
       var btn = document.getElementById('copyLink');
       var msg = document.getElementById('copiedMsg');
