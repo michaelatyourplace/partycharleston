@@ -7,8 +7,8 @@
   <title>College of Charleston Party School Reputation | CofC Social Life | Party Charleston</title>
   <meta name="description" content="What social life at the College of Charleston is really like: Greek life, the Upper King bar scene, campus size, the 68% female student body, and how CofC compares to other Charleston schools.">
   <link rel="canonical" href="https://www.partycharleston.com/parties/college-of-charleston-party-school.html">
-  <link rel="icon" type="image/png" href="/bach-party/img/favicon.png">
-  <link rel="apple-touch-icon" href="/bach-party/img/favicon.png">
+  <link rel="icon" type="image/png" href="/parties/img/favicon.png">
+  <link rel="apple-touch-icon" href="/parties/img/favicon.png">
 
   <meta property="og:type" content="article">
   <meta property="og:title" content="College of Charleston's Party School Reputation">
@@ -18,7 +18,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <style>
@@ -233,6 +233,120 @@
     .eat-guide h3.sub-h { margin-top: 2.25rem; }
   </style>
 
+
+  <style>
+    /* ===== Gen Z theme (overrides the base styles above) ===== */
+    :root {
+      --paper: #FFFFFF;
+      --paper-deep: #F1F1F1;
+      --ink: #121014;
+      --ink-soft: #4B4458;
+      --pink: #FF2E93;
+      --pink-ink: #D1006B;
+      --orange: #C8FF3D;
+      --teal: #4D5BFF;
+      --line: #121014;
+      --lime: #C8FF3D;
+      --blue: #4D5BFF;
+      --display: "Unbounded", system-ui, sans-serif;
+      --body: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    body { background: #FFFFFF; }
+    ::selection { background: var(--lime); color: var(--ink); }
+    a { color: var(--pink-ink); text-decoration-thickness: 2px; }
+    a:hover { color: var(--ink); background: var(--lime); }
+    :focus-visible { outline-color: var(--blue); }
+
+    /* Header */
+    .topbar { background: var(--ink); border-bottom: 4px solid var(--lime); box-shadow: none; }
+    .brand { font-family: var(--display); font-weight: 800; letter-spacing: -.02em; }
+    .brand span { color: var(--lime); }
+    .topbar .nav-link { font-weight: 600; }
+    .topbar .nav-link:hover { color: var(--lime); background: none; }
+
+    /* Headings */
+    h1, h2 { font-family: var(--display); font-style: normal; text-transform: none; letter-spacing: -.03em; line-height: 1.02; }
+    h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); max-width: 20ch; }
+    h1::after {
+      content: "no cap"; display: inline-block; vertical-align: middle; margin-left: .6rem;
+      font-family: var(--body); font-size: .9rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase;
+      background: var(--lime); color: var(--ink); border: 3px solid var(--ink); border-radius: 999px;
+      padding: .25rem .8rem; transform: rotate(-6deg); box-shadow: 3px 3px 0 var(--ink);
+    }
+    h2 { font-size: clamp(1.7rem, 3.8vw, 2.6rem); }
+    .eat-guide h2, .more-reading h2 {
+      display: inline-block; background: linear-gradient(transparent 58%, var(--lime) 58%); padding: 0 .15em;
+    }
+
+    /* Breadcrumb + meta */
+    .crumbs a { color: var(--ink-soft); }
+    .crumbs a:hover { background: var(--lime); color: var(--ink); }
+    .meta { border-top: 3px solid var(--ink); }
+    .meta span {
+      background: var(--blue); color: #fff; font-weight: 700; font-size: .85rem; text-transform: uppercase;
+      letter-spacing: .06em; border-radius: 999px; padding: .2rem .8rem;
+    }
+
+    /* Hero photo */
+    .hero-photo {
+      border: 4px solid var(--ink); border-radius: 26px; box-shadow: 10px 10px 0 var(--pink);
+      transform: rotate(-.6deg); background: var(--blue);
+    }
+
+    /* Lede + jump chips */
+    .lede { font-size: 1.3rem; font-weight: 500; }
+    .jump a {
+      border: 3px solid var(--ink); background: #fff; box-shadow: 3px 3px 0 var(--ink);
+      transition: transform .12s ease, box-shadow .12s ease;
+    }
+    .jump li:nth-child(1) a { background: var(--lime); }
+    .jump li:nth-child(2) a { background: #FFB8DD; }
+    .jump li:nth-child(3) a { background: #B9C0FF; }
+    .jump li:nth-child(4) a { background: #FFE66B; }
+    .jump a:hover { background: var(--ink); color: #fff; transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--pink); }
+
+    /* Article sections as cards */
+    .eat-guide, .more-reading {
+      background: #fff; border: 3px solid var(--ink); border-radius: 24px;
+      padding: clamp(1.5rem, 4vw, 2.5rem); margin-top: 3.5rem; box-shadow: 8px 8px 0 var(--ink);
+    }
+    .eat-guide.section, .more-reading.section { padding-top: clamp(1.5rem, 4vw, 2.5rem); }
+    #campus { box-shadow: 8px 8px 0 var(--blue); }
+    #greek { box-shadow: 8px 8px 0 var(--pink); }
+    #compare { box-shadow: 8px 8px 0 var(--lime); }
+    .eat-guide p, .more-reading p { color: #241F2B; }
+    .eat-guide figure img { border: 3px solid var(--ink); border-radius: 18px; }
+
+    /* "Where students go out" panel */
+    .ride-lead {
+      background: linear-gradient(135deg, var(--blue) 0%, #8A2BE2 55%, var(--pink) 100%);
+      border: 3px solid var(--ink); border-radius: 26px; box-shadow: 10px 10px 0 var(--ink); position: relative;
+    }
+    .ride-lead::before {
+      content: "\2728 the strip"; position: absolute; top: -18px; right: 24px;
+      background: var(--lime); color: var(--ink); border: 3px solid var(--ink); border-radius: 999px;
+      font-weight: 700; font-size: .85rem; text-transform: uppercase; padding: .25rem .9rem; transform: rotate(4deg);
+    }
+    .ride-lead p { color: #fff; }
+    .ride-lead a { color: var(--lime); }
+    .ride-lead a:hover { color: var(--ink); background: var(--lime); }
+
+    /* Footer */
+    .foot { border-top: 4px solid var(--lime); }
+    .foot h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+    .foot h3 { color: var(--lime); }
+    .pill-btn { background: var(--lime); color: var(--ink); border: 3px solid #fff; }
+    .pill-btn:hover { background: var(--pink); color: #fff; }
+    .foot__base a:hover, .foot ul a:hover { color: var(--lime); background: none; }
+
+    @media (max-width: 575px) {
+      h1::after { display: none; }
+      .hero-photo { transform: none; box-shadow: 6px 6px 0 var(--pink); }
+      .eat-guide, .more-reading { box-shadow: 5px 5px 0 var(--ink); }
+    }
+    @media (prefers-reduced-motion: reduce) { .jump a { transition: none; } }
+  </style>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -272,6 +386,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Parties",
+          "item": "https://www.partycharleston.com/parties/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "CofC Party School",
           "item": "https://www.partycharleston.com/parties/college-of-charleston-party-school.html"
         }
@@ -303,7 +423,7 @@
         <ul class="navbar-nav align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
           <li class="nav-item"><a class="nav-link" href="/king-street-bar-crawl/index.html">Bar Crawl</a></li>
           <li class="nav-item"><a class="nav-link" href="/charleston-party-scene/index.html">Nightlife</a></li>
-          <li class="nav-item"><a class="nav-link" href="/bach-party/index.html">Bachelorette</a></li>
+          <li class="nav-item"><a class="nav-link" href="/parties/girls-night-out.html">Bachelorette</a></li>
         </ul>
       </div>
     </nav>
@@ -313,7 +433,7 @@
 
     <div class="measure">
       <nav class="crumbs" aria-label="Breadcrumb">
-        <a href="/">Home</a><span class="sep">/</span><span aria-current="page">CofC Party School</span>
+        <a href="/">Home</a><span class="sep">/</span><a href="/parties/index.html">Parties</a><span class="sep">/</span><span aria-current="page">CofC Party School</span>
       </nav>
 
       <h1>College of Charleston's Party School Reputation</h1>
@@ -383,11 +503,8 @@
       <div>
         <h3>Bach Parties</h3>
         <ul>
-          <li><a href="/bach-party/index.html">Bachelorette Guide</a></li>
-          <li><a href="/bach-party/charleston-bachelor-party.html">Bachelor Guide</a></li>
-          <li><a href="/bach-party/experiences/index.html">Experiences</a></li>
-          <li><a href="/bach-party/charleston-bachelorette-boat-charters.html">Boat Charters</a></li>
-          <li><a href="/bach-party/where-to-stay-charleston-bachelorette.html">Where To Stay</a></li>
+          <li><a href="/parties/girls-night-out.html">Bachelorette Guide</a></li>
+          <li><a href="/parties/charleston-party-boat.html">Party Boats</a></li>
         </ul>
       </div>
       <div>
