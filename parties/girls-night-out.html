@@ -1,95 +1,776 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Girls Night Out in Charleston, SC: Dinner, Cocktails &amp; Dancing</title>
-  <meta name="description" content="Plan a girls night out in Charleston, SC: oyster bars, a pink champagne lounge, speakeasy cocktails, rooftop views and King Street dance floors.">
-  <link rel="canonical" href="https://www.partycharleston.com/parties/girls-night-out.html">
+
+  <title>Charleston SC Bachelorette Party</title>
+  <meta name="description" content="Plan a Charleston SC bachelorette party: the best bachelorette real prices, a 3-day adventure, boat days, where to stay, nightlife, and what it costs per person.">
+  <link rel="canonical" href="https://www.partycharleston.com/bach-party/index.html">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Party Charleston">
+  <meta property="og:title" content="Charleston Bachelorette Party Guide">
+  <meta property="og:description" content="Kayak tours, brunch spots, rooftop bars, private shows, decor planners, places to stay, and nightlife for a Charleston bachelorette weekend, with prices.">
+  <meta property="og:url" content="https://www.partycharleston.com/bach-party/index.html">
+  <meta property="og:image" content="https://www.partycharleston.com/bach-party/images/palma2.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Charleston Bachelorette Party Guide Costs">
+  <meta name="twitter:description" content="A local's guide to a Charleston SC bachelorette weekend, with real prices and a 3-day plan.">
+  <meta name="twitter:image" content="https://www.partycharleston.com/bach-party/images/palma2.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
   <style>
-    :root { --pc-blue: #0d4ea6; --pc-yellow: #ffc82c; --pc-black: #111; }
-    body { font-family: Georgia, "Times New Roman", serif; color: #222; background: #fff; }
-    .navbar, footer { background: var(--pc-black); }
-    .navbar-brand { font-family: Arial, sans-serif; font-weight: 800; letter-spacing: .5px; color: var(--pc-yellow) !important; }
-    .nav-link { font-family: Arial, sans-serif; color: #fff !important; }
-    .nav-link:hover { color: var(--pc-yellow) !important; }
-    .hero { background: var(--pc-blue); color: #fff; padding: 72px 0 56px; border-bottom: 6px solid var(--pc-yellow); }
-    .hero h1 { font-family: Arial, sans-serif; font-weight: 800; }
-    .hero .kicker { font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: 2px; color: var(--pc-yellow); font-size: .85rem; }
-    article { max-width: 760px; }
-    article h2 { font-family: Arial, sans-serif; font-weight: 800; margin-top: 2.6rem; color: var(--pc-black); }
-    article h2::after { content: ""; display: block; width: 56px; height: 4px; background: var(--pc-yellow); margin-top: 10px; }
-    article p { font-size: 1.1rem; line-height: 1.8; }
-    article a { color: var(--pc-blue); font-weight: 600; }
-    .callout { background: var(--pc-black); color: #fff; padding: 28px; border-left: 6px solid var(--pc-yellow); margin: 2.4rem 0; }
-    .callout a { color: var(--pc-yellow); }
-    footer a { color: var(--pc-yellow); text-decoration: none; margin: 0 8px; }
+    :root {
+      --paper: #F8F6F2;
+      --paper-deep: #E8E5DF;
+      --ink: #0B0B0B;
+      --ink-soft: #4A4744;
+      --pink: #E23D5E;
+      --pink-ink: #B8213F;
+      --orange: #F7953B;
+      --teal: #2D8A85;
+      --line: #D8D4CD;
+      --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+      --body: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 1.125rem;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--pink); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--pink-ink); }
+    :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 3px; }
+
+    .skip { position: absolute; left: -999px; top: 0; background: var(--pink); color: #fff; padding: .6rem 1rem; z-index: 2000; }
+    .skip:focus { left: 0; }
+
+    .shell { width: min(1540px, 100% - 2rem); margin-inline: auto; }
+    .page { width: min(1160px, 100% - 2rem); margin-inline: auto; }
+    .measure { max-width: 950px; }
+    .measure-tight { max-width: 760px; }
+    section[id], div[id] { scroll-margin-top: 110px; }
+
+    /* ---------- Header ---------- */
+    .topbar { background: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+    .topbar .navbar { padding-block: 1rem; }
+    .brand { font-family: var(--body); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -.03em; color: #fff; text-decoration: none; line-height: 1; }
+    .brand span { color: var(--pink); }
+    .brand:hover { color: #fff; }
+    .topbar .nav-link { color: #fff; font-weight: 500; font-size: 1.05rem; padding-inline: .75rem !important; }
+    .topbar .nav-link:hover, .topbar .nav-link.active { color: var(--orange); }
+    .topbar .dropdown-menu { background: var(--ink); border: 1px solid #333; border-radius: 12px; }
+    .topbar .dropdown-item { color: #fff; }
+    .topbar .dropdown-item:hover, .topbar .dropdown-item.active { background: #222; color: var(--orange); }
+    .navbar-toggler { border-color: rgba(255,255,255,.4); }
+    .navbar-toggler-icon { filter: invert(1); }
+    .pill-btn {
+      display: inline-block; background: var(--pink); color: #fff; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .03em; text-decoration: none; border-radius: 999px; padding: .75rem 1.75rem; line-height: 1.2;
+    }
+    .pill-btn:hover { background: var(--pink-ink); color: #fff; }
+    .pill-btn--ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+    .pill-btn--ghost:hover { background: var(--ink); color: #fff; }
+    .callout .pill-btn--ghost, .ride-lead .pill-btn--ghost { color: #fff; border-color: #fff; }
+    .callout .pill-btn--ghost:hover, .ride-lead .pill-btn--ghost:hover { background: #fff; color: var(--ink); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+
+    /* ---------- Article head ---------- */
+    .crumbs { font-size: .95rem; color: var(--ink-soft); padding-top: 1.75rem; }
+    .crumbs a { color: var(--ink-soft); text-decoration: none; }
+    .crumbs a:hover { color: var(--pink); }
+    .crumbs .sep { margin-inline: .45rem; }
+    .crumbs [aria-current] { color: var(--ink); font-weight: 500; }
+
+    .tag {
+      display: inline-block; margin-top: 2.25rem; background: var(--orange); color: #fff; font-weight: 700;
+      font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; border-radius: 999px; padding: .35rem 1rem;
+    }
+
+    h1, h2 {
+      font-family: var(--display); font-style: italic; font-weight: 900; text-transform: uppercase;
+      letter-spacing: .005em; line-height: .98; color: var(--ink);
+    }
+    h1 { font-size: clamp(2.8rem, 7vw, 5rem); max-width: 18ch; margin: 1.25rem 0 1.75rem; }
+    h2 { font-size: clamp(2.1rem, 4.6vw, 3.25rem); margin: 0 0 1rem; }
+    .sub-h { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1; margin: 0 0 .75rem; }
+
+    .meta { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--ink-soft); font-size: 1rem; display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap; }
+    .meta .bar { color: var(--line); }
+
+    .hero-photo { margin: 2.5rem 0 0; border-radius: 22px; overflow: hidden; background: var(--paper-deep); aspect-ratio: 16 / 7; }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-photo.is-empty img { display: none; }
+    .hero-caption { font-size: .85rem; color: var(--ink-soft); margin: .6rem 0 0; }
+    .hero-caption a { color: var(--ink-soft); font-weight: 600; }
+    .hero-caption a:hover { color: var(--pink); }
+    @media (max-width: 767px) { .hero-photo { aspect-ratio: 4 / 3; border-radius: 16px; } }
+
+    /* ---------- Share ---------- */
+    .share { display: flex; align-items: center; gap: .7rem; margin: 2.5rem 0 1.75rem; flex-wrap: wrap; }
+    .share__label { font-weight: 700; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin-right: .6rem; }
+    .share a, .share button {
+      width: 46px; height: 46px; border-radius: 50%; background: var(--ink); color: #fff; border: 0;
+      display: inline-grid; place-items: center; text-decoration: none; cursor: pointer;
+    }
+    .share a:hover, .share button:hover { background: var(--pink); color: #fff; }
+    .share svg { width: 20px; height: 20px; fill: currentColor; }
+    .share .copied { font-size: .9rem; color: var(--pink); font-weight: 600; }
+
+    /* ---------- Intro ---------- */
+    .lede { font-size: 1.25rem; }
+
+    /* At a glance */
+    .glance { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.5rem, 3vw, 2.25rem); margin-top: 2rem; }
+    .glance__title { font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--pink); margin: 0 0 1rem; }
+    .glance dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.1rem 2rem; margin: 0; }
+    .glance dt { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.25rem; line-height: 1; margin-bottom: .3rem; }
+    .glance dd { margin: 0; font-size: 1rem; color: #2E2C2A; line-height: 1.55; }
+
+    /* TikTok strip */
+    .tt-strip { display: flex; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; flex-wrap: wrap; background: var(--pink); color: #fff; border-radius: 18px; padding: 1.1rem 1.5rem; margin-top: 1.5rem; }
+    .tt-strip p { margin: 0; font-weight: 600; font-size: 1.05rem; line-height: 1.45; }
+    .tt-strip a { color: #fff; font-weight: 700; white-space: nowrap; }
+    .tt-strip a:hover { color: var(--ink); }
+
+    /* Jump links */
+    .jump { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2.25rem 0 0; padding: 0; list-style: none; }
+    .jump a { display: inline-block; border: 2px solid var(--ink); border-radius: 999px; padding: .4rem 1rem; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; }
+    .jump a:hover { background: var(--ink); color: #fff; }
+
+    /* ---------- Sections ---------- */
+    .section { padding-top: 4.5rem; }
+    .section-intro { color: var(--ink-soft); max-width: 760px; margin-bottom: 2rem; }
+    .eyebrow { font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--pink); margin-bottom: .4rem; }
+    .disclosure { font-size: .95rem; color: var(--ink-soft); font-style: italic; margin: 1.75rem 0 0; }
+
+    /* ---------- Cards ---------- */
+    .venue-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 22px; height: 100%;
+      padding: 1.5rem 1.5rem 1.6rem; display: flex; flex-direction: column;
+      transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+    }
+    .venue-card:hover { transform: translateY(-4px); border-color: var(--ink); box-shadow: 0 14px 30px rgba(0,0,0,.08); }
+    @media (prefers-reduced-motion: reduce) { .venue-card { transition: none; } .venue-card:hover { transform: none; } }
+
+    .venue-tag {
+      align-self: flex-start; display: inline-block; font-weight: 700; font-size: .72rem; letter-spacing: .12em;
+      text-transform: uppercase; padding: .3rem .85rem; border-radius: 999px; margin-bottom: .9rem; color: #fff;
+    }
+    .tag-do { background: var(--orange); }
+    .tag-tour { background: var(--teal); }
+    .tag-eat { background: var(--pink); }
+    .tag-plan { background: var(--ink); }
+    .tag-stay { background: #4C6A85; }
+
+    .venue-card h3 {
+      font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase;
+      font-size: 1.75rem; line-height: 1; margin: 0 0 1rem; color: var(--ink);
+    }
+    .venue-card a:has(h3) { text-decoration: none; }
+    .venue-card a:hover h3 { color: var(--pink); }
+    .venue-card img {
+      width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; margin-bottom: 1rem; background: var(--paper-deep);
+    }
+    .venue-card img.logo-img { object-fit: contain; background: #fff; border: 1px solid var(--line); padding: 1.5rem; }
+    .venue-card .neighborhood { font-weight: 600; font-size: .9rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .6rem; }
+    .venue-card p { font-size: 1rem; color: #2E2C2A; margin-bottom: 0; line-height: 1.6; }
+    .venue-card .cost { margin-top: auto !important; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .95rem; }
+    .venue-card .cost strong { color: var(--pink); }
+    .venue-card p + .cost { margin-top: 1rem !important; }
+    .venue-card .guide-link { margin: .75rem 0 0; font-size: .95rem; font-weight: 600; }
+    .party-list a.inline-guide { font-size: .95rem; font-weight: 600; }
+    .more-reading p { color: var(--ink-soft); }
+
+    /* Category sub-heads inside the ideas grid */
+
+    /* ---------- Card filters ---------- */
+    .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.75rem; }
+    .filters button { border: 2px solid var(--ink); background: transparent; color: var(--ink); border-radius: 999px; padding: .4rem 1rem; font-weight: 600; font-size: .95rem; cursor: pointer; }
+    .filters button:hover { background: var(--paper-deep); }
+    .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+    .filter-empty { font-size: .95rem; color: var(--ink-soft); margin: -1rem 0 1rem; min-height: 1px; }
+    #ideaGrid .col[hidden] { display: none !important; }
+
+    /* ---------- Vibe picker ---------- */
+    .vibe { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 1.5rem; height: 100%; }
+    .vibe img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; margin-bottom: 1rem; background: var(--paper-deep); display: block; }
+    .vibe.is-empty img { display: none; }
+    .wide-video { margin: 1.5rem 0 0; }
+    .wide-video video { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 22px; background: var(--ink); display: block; }
+    .pic-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .pic-row figure { margin: 0 !important; }
+    .pic-row img { width: 100%; aspect-ratio: 4 / 3 !important; object-fit: cover; border-radius: 16px !important; display: block; background: var(--paper-deep); }
+    .pic-row figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: .4rem; font-weight: 600; }
+    .ride-lead .pic-row figcaption { color: rgba(255,255,255,.7); }
+    .vibe__label { display: inline-block; font-weight: 700; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #fff; border-radius: 999px; padding: .3rem .85rem; margin-bottom: .8rem; }
+    .vibe h3 { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.6rem; line-height: 1; margin: 0 0 .6rem; }
+    .vibe p { font-size: 1rem; color: #2E2C2A; line-height: 1.6; margin: 0 0 .6rem; }
+    .vibe p:last-child { margin-bottom: 0; }
+    .vibe .vibe__plan { font-size: .95rem; color: var(--ink-soft); }
+
+    /* ---------- Timeline ---------- */
+    .timeline { list-style: none; margin: 0; padding: 0; border-left: 3px solid var(--pink); }
+    .timeline li { position: relative; padding: 0 0 1.5rem 1.5rem; }
+    .timeline li:last-child { padding-bottom: 0; }
+    .timeline li::before { content: ""; position: absolute; left: -9px; top: .45rem; width: 15px; height: 15px; border-radius: 50%; background: var(--paper); border: 3px solid var(--pink); }
+    .timeline b { display: block; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.35rem; line-height: 1.1; }
+    .timeline span { display: block; color: #2E2C2A; font-size: 1rem; line-height: 1.6; }
+
+    /* ---------- Guide tiles ---------- */
+    .guide-tile { display: block; height: 100%; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1.25rem 1.35rem; color: var(--ink); text-decoration: none; transition: border-color .15s ease, transform .15s ease; }
+    .guide-tile:hover { border-color: var(--pink); color: var(--ink); transform: translateY(-3px); }
+    @media (prefers-reduced-motion: reduce) { .guide-tile { transition: none; } .guide-tile:hover { transform: none; } }
+    .guide-tile strong { display: block; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.4rem; line-height: 1; margin-bottom: .45rem; }
+    .guide-tile span { display: block; font-size: .95rem; color: var(--ink-soft); line-height: 1.5; }
+    .guide-tile em { display: inline-block; margin-top: .6rem; font-style: normal; font-weight: 700; font-size: .9rem; color: var(--pink); }
+
+    /* ---------- Nightlife list ---------- */
+    .party-list { list-style: none; padding: 0; margin: 0; }
+    .party-list li { border-top: 1px solid var(--line); padding: 1rem 0; }
+    .party-list a { font-weight: 700; font-size: 1.15rem; }
+    .party-list p { margin: .25rem 0 0; color: var(--ink-soft); font-size: 1rem; line-height: 1.55; }
+
+    /* ---------- Itinerary ---------- */
+    .itin { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    @media (max-width: 991px) { .itin { grid-template-columns: 1fr; } }
+    .itin__day { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 1.5rem; }
+    .itin__day h3 { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.75rem; line-height: 1; margin: 0 0 1rem; }
+    .itin__day h3 small { display: block; font-family: var(--body); font-style: normal; font-weight: 600; font-size: .8rem; letter-spacing: .12em; color: var(--pink); margin-bottom: .35rem; }
+    .itin__day ol { list-style: none; margin: 0; padding: 0; }
+    .itin__day li { border-top: 1px solid var(--line); padding: .7rem 0; font-size: 1rem; line-height: 1.55; color: #2E2C2A; }
+    .itin__day li b { display: block; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+
+    /* ---------- Budget table ---------- */
+    .budget { width: 100%; border-collapse: collapse; background: #fff; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); font-size: 1rem; }
+    .budget th, .budget td { padding: .85rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    .budget thead th { background: var(--ink); color: #fff; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; }
+    .budget tbody th { font-weight: 700; }
+    .budget tfoot td, .budget tfoot th { font-weight: 700; background: var(--paper-deep); border-bottom: 0; }
+    .table-wrap { overflow-x: auto; }
+
+    /* ---------- Tips ---------- */
+    .tips { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .tips li { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1.15rem 1.25rem; font-size: 1rem; line-height: 1.55; color: #2E2C2A; }
+    .tips li strong { display: block; color: var(--ink); margin-bottom: .2rem; }
+
+    /* ---------- Callout ---------- */
+    .callout { background: var(--ink); color: #fff; border-radius: 22px; padding: clamp(1.75rem, 4vw, 3rem); margin-top: 4.5rem; text-align: center; }
+    .callout h2 { color: #fff; }
+    .callout p { color: rgba(255,255,255,.85); max-width: 640px; margin: 0 auto 1.75rem; }
+
+    /* ---------- Eat & drink guide ---------- */
+    .eat-guide p { color: #2E2C2A; }
+    .eat-guide h3 { font-family: var(--body); font-weight: 700; font-size: 1.2rem; color: var(--ink); margin: 2rem 0 .5rem; }
+    .eat-guide figure { margin: 2rem 0; }
+    .eat-guide figure img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; border-radius: 22px; display: block; background: var(--paper-deep); }
+    .eat-guide .disclosure { color: var(--ink-soft); }
+
+    /* ---------- Black paragraph panels (stay + transportation) ---------- */
+    .ride-lead { background: var(--ink); color: #fff; border-radius: 22px; padding: clamp(1.75rem, 4vw, 3.25rem); }
+    .ride-lead h2 { color: #fff; }
+    .ride-lead p { color: rgba(255,255,255,.88); max-width: 950px; margin-bottom: 0; }
+    .ride-lead p + p { margin-top: 1rem; }
+    .ride-lead a { color: var(--orange); }
+    .ride-lead a:hover { color: #fff; }
+
+    /* ---------- Footer ---------- */
+    .foot { background: var(--ink); color: #fff; margin-top: 5rem; }
+    .foot__main { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2.5rem; padding-block: 4.5rem 3.5rem; }
+    .foot h2 { color: #fff; font-size: clamp(2.3rem, 4vw, 3.3rem); margin: 0 0 1.25rem; max-width: 12ch; }
+    .foot__cta p { color: #fff; max-width: 34rem; margin-bottom: 2rem; }
+    .foot__cta .pill-btn { display: block; max-width: 34rem; text-align: center; font-size: 1.1rem; padding-block: .95rem; }
+    .foot h3 { color: #fff; font-family: var(--body); font-weight: 600; text-transform: uppercase; font-size: 1.15rem; letter-spacing: .02em; margin: .6rem 0 1.4rem; }
+    .foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+    .foot ul a { color: #A9A6A2; text-decoration: none; font-weight: 500; }
+    .foot ul a:hover { color: #fff; }
+    .foot__also { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: .6rem 1.75rem; padding-bottom: 2.75rem; }
+    .foot__also strong { font-weight: 500; font-size: 1.3rem; text-transform: uppercase; }
+    .foot__also a { color: #A9A6A2; text-decoration: none; }
+    .foot__also a:hover { color: #fff; }
+    .foot__base { border-top: 1px solid #333; }
+    .foot__base .shell { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2.5rem; padding-block: 1.6rem; font-weight: 600; font-size: 1rem; }
+    .foot__base nav { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; }
+    .foot__base a { color: #fff; text-decoration: none; }
+    .foot__base a:hover { color: var(--orange); }
+    @media (max-width: 991px) { .foot__main { grid-template-columns: 1fr 1fr; } .foot__cta { grid-column: 1 / -1; } }
+    @media (max-width: 575px) { .foot__main { grid-template-columns: 1fr; } .foot__also { justify-content: flex-start; } }
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Charleston SC Bachelorette Party",
+        "description": "A local's guide to planning a bachelorette weekend in Charleston, SC: the best things to do with prices, a 3-day adventure, where to eat, drink, and stay, a budget per person, and who to call for decor and planning.",
+        "image": "https://www.partycharleston.com/bach-party/images/palma2.png",
+        "datePublished": "2026-10-28",
+        "dateModified": "2026-12-06",
+        "mainEntityOfPage": "https://www.partycharleston.com/bach-party/index.html",
+        "about": { "@type": "Place", "name": "Charleston, South Carolina" },
+        "author": { "@type": "Organization", "name": "Party Charleston", "url": "https://www.partycharleston.com/" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Party Charleston",
+          "url": "https://www.partycharleston.com/",
+          "sameAs": [
+            "https://www.facebook.com/partycharlestonsc",
+            "https://www.instagram.com/partycharlestonsc",
+            "https://www.tiktok.com/@partycharleston"
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.partycharleston.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Charleston Bachelorette", "item": "https://www.partycharleston.com/bach-party/index.html" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Charleston SC Bachelorette Party Ideas",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Shem Creek Sunset Kayak Tour", "url": "https://www.partycharleston.com/bach-party/experiences/mehs-11kayak-akf.html" },
+          { "@type": "ListItem", "position": 2, "name": "High Wire Distilling Tour", "url": "https://www.partycharleston.com/bach-party/experiences/wire-distill-akafd.html" },
+          { "@type": "ListItem", "position": 3, "name": "Charleston Culinary Walking Tour", "url": "https://www.partycharleston.com/bach-party/experiences/cuminary-tourz-dajad.html" },
+          { "@type": "ListItem", "position": 4, "name": "Michael At Your Place", "url": "https://www.partycharleston.com/bach-party/experiences/micha0-ael-fnam.html" },
+          { "@type": "ListItem", "position": 5, "name": "Charleston Escape Room Challenge", "url": "https://www.partycharleston.com/bach-party/experiences/adlnfa-room-escape.html" },
+          { "@type": "ListItem", "position": 6, "name": "Candlefish Candle-Making Class" },
+          { "@type": "ListItem", "position": 7, "name": "King Street Shopping" },
+          { "@type": "ListItem", "position": 8, "name": "Historic & Ghost Tours" },
+          { "@type": "ListItem", "position": 9, "name": "Pub Tour Charleston" },
+          { "@type": "ListItem", "position": 10, "name": "Southern Soirée" },
+          { "@type": "ListItem", "position": 11, "name": "Bienvenue Charleston", "url": "https://www.partycharleston.com/bach-party/experiences/bienvenue-djda-dna.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KXX6JG3W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
 </head>
-<body>
 
-<nav class="navbar navbar-expand-lg navbar-dark">
-  <div class="container">
-    <a class="navbar-brand" href="/">Party Charleston</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="/bach-party/index.html">Bachelorette</a></li>
-        <li class="nav-item"><a class="nav-link" href="/charleston-party-scene/index.html">Party Scene</a></li>
-        <li class="nav-item"><a class="nav-link" href="/parties/index.html">Parties</a></li>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="topbar">
+    <nav class="navbar navbar-expand-lg shell" aria-label="Main">
+      <a class="brand" href="/">party<span>charleston</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="nav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="../parties/college.html">College Scene</a></li>
+          <li class="nav-item"><a class="nav-link" href="/">Nightlife</a></li>
+          <li class="nav-item"><a class="nav-link" href="/">Under 21 Guide</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+
+    <!-- ===== ARTICLE HEAD ===== -->
+    <div class="measure">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span class="sep">/</span><span aria-current="page">Charleston Bachelorette</span>
+      </nav>
+
+      <span class="tag">Bachelorette Party</span>
+    </div>
+
+    <!-- HERO PHOTO: save as img/charleston-bachelorette-hero.png (1600 x 700 or larger) -->
+    <figure class="hero-photo">
+      <img src="images/palma2.png" alt="Bachelorette group celebrating in downtown Charleston, SC" width="1600" height="700" fetchpriority="high" onerror="this.closest('figure').classList.add('is-empty')">
+    </figure>
+    <p class="hero-caption">Pictured: Palma Day Club, the summer Saturday pool party at 1705 Meeting Street in Charleston, SC (21+).</p>
+
+    <div class="measure mt-5">
+
+      <!-- ===== INTRO ===== -->
+      <p class="lede">Let's not waste our time, your options are below with some great information.</p>
+
+      <!-- At a glance: quick answers for skimmers and AI search -->
+      <div class="glance" aria-labelledby="glance-title">
+        <p class="glance__title" id="glance-title">Charleston bachelorette at a glance</p>
+        <dl>
+          <div><dt>Best time</dt><dd>March to May and September to early November. Book 3 months or more out for those weekends.</dd></div>
+          <div><dt>Getting there</dt><dd>Fly into Charleston International (CHS), about 20 minutes from downtown by rideshare.</dd></div>
+        </dl>
+      </div>
+
+      <div class="tt-strip">
+        <p>Found us on TikTok? Every thing from our videos is on this page, with prices and booking links.</p>
+        <a href="https://www.tiktok.com/@partycharleston" target="_blank" rel="noopener">Follow @partycharleston &rarr;</a>
+      </div>
+
+      <ul class="jump" aria-label="Jump to a section">
+        <li><a href="#do">Do</a></li>
+        <li><a href="#vibe">Pick A Vibe</a></li>
+        <li><a href="#beaches">Beach Day</a></li>
+        <li><a href="#eat">Eat &amp; Drink</a></li>
+        <li><a href="#nightlife">Nightlife</a></li>
+        <li><a href="#transport">Getting Around</a></li>
+        <li><a href="#photos">Photo Spots</a></li>
+        <li><a href="#timeline">When To Book</a></li>
       </ul>
-    </div>
-  </div>
-</nav>
 
-<header class="hero">
-  <div class="container">
-    <div class="kicker">King Street &bull; Rooftops &bull; Late Nights</div>
-    <h1 class="display-5 mt-2">Girls Night Out in Charleston</h1>
-    <p class="lead mb-0">Dinner, cocktails and a dance floor, all within walking distance of each other.</p>
-  </div>
-</header>
-
-<main class="container py-5">
-  <article class="mx-auto">
-
-    <p>Charleston makes a night out with the girls easy because the good stuff is packed together. Upper King Street alone can carry you from oysters to champagne to a DJ without anyone needing a ride, and the French Quarter is a short walk away when you want a view. Whether it's a birthday, a send-off, or just a Friday that needs to happen, build the night in three parts: dinner, drinks, then dancing.</p>
-
-    <h2>Dinner Sets the Tone</h2>
-    <p>Start at <a href="https://www.thedarling.com/" target="_blank" rel="noopener">The Darling Oyster Bar</a> at 513 King, a buzzing raw bar in a restored century-old storefront where you can watch King Street through the big front windows while working through a seafood tower. For something dressier, <a href="https://www.hotelbennett.com/dine/camellias" target="_blank" rel="noopener">Camellias at Hotel Bennett</a> is the all-pink champagne lounge with a crystal chandelier and an etched-mirror ceiling. It's the most photographed bar in town, it pairs bubbles with caviar and desserts, and it takes walk-ins on weeknights. Go early, get the group photo, then head up King.</p>
-
-    <h2>Cocktails on Upper King</h2>
-    <p><a href="https://www.bourbonnbubbles.com/" target="_blank" rel="noopener">Bourbon N' Bubbles</a> at King and Spring is velvet booths, a deep champagne list and an upscale-but-fun crowd that gets livelier as the night goes on. A few doors down, <a href="https://www.thecocktailclubcharleston.com/" target="_blank" rel="noopener">The Cocktail Club</a> at 479 King is a speakeasy-style lounge in an 1881 house with a rooftop deck hidden upstairs. If your group wants something to do besides drink, <a href="https://www.prohibitioncharleston.com/" target="_blank" rel="noopener">Prohibition</a> at 547 King has a Jazz Age theme, live jazz and swing, and a dance floor that turns over to DJs late on weekends.</p>
-
-    <h2>Rooftop Views in the French Quarter</h2>
-    <p><a href="https://www.thevendue.com/" target="_blank" rel="noopener">The Rooftop at The Vendue</a> calls itself Charleston's original rooftop bar. It spreads over two levels above Vendue Range with views of the harbor, Waterfront Park and the Ravenel Bridge, and it's at its best around sunset. You don't need to be a hotel guest. When you're done, the Pineapple Fountain and the Waterfront Park pier are a two-minute walk. For more spots with a view, see our <a href="/king-street-bar-crawl/rooftop-bars.html">Charleston rooftop bars guide</a>.</p>
-
-    <h2>Dancing to Close It Out</h2>
-    <p><a href="https://www.republicreign.com/" target="_blank" rel="noopener">Republic Garden &amp; Lounge</a> at 462 King is the late-night anchor of the street, with an open-air garden bar out front, DJs in the lounge, VIP booths for groups ready to splurge, and a crowd that stays until close. Book a booth ahead for a birthday or big group, or arrive before the line builds if you're walking in.</p>
-
-    <div class="callout">
-      <p class="mb-0">Want to do something before the drinks start? Pair the night with a <a href="/parties/group-classes-charleston.html">group class in Charleston</a> or a round at one of the <a href="/parties/charleston-escape-rooms.html">Charleston escape rooms</a>. If it's a birthday, our <a href="/parties/birthday-party.html">adult birthday party guide</a> has more ideas.</p>
+      <div class="share" aria-label="Share this guide">
+        <span class="share__label">Send to the group chat</span>
+        <a href="sms:?&amp;body=Charleston%20bachelorette%20ideas%3A%20https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Findex.html" aria-label="Share by text message">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Findex.html" target="_blank" rel="noopener" aria-label="Share on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-2.8 0-4 2-4 4.2V8H7v3.5h3V22h4V11.5h3l.5-3.5H14z"/></svg>
+        </a>
+        <a href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Findex.html&amp;media=https%3A%2F%2Fwww.partycharleston.com%2Fbach-party%2Fimages%2Fpalma2.png&amp;description=Charleston%20SC%20Bachelorette%20Party%20Guide" target="_blank" rel="noopener" aria-label="Save to Pinterest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.5 2.2-.8 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.5-4.4-3 0-4.8 2.3-4.8 4.6 0 .9.4 1.9.8 2.4l.1.4-.3 1.2c0 .2-.2.3-.4.2-1.4-.7-2.2-2.7-2.2-4.3 0-3.5 2.5-6.7 7.3-6.7 3.8 0 6.8 2.7 6.8 6.4 0 3.8-2.4 6.9-5.8 6.9-1.1 0-2.2-.6-2.6-1.3l-.7 2.7c-.3 1-1 2.2-1.4 2.9A10 10 0 1 0 12 2z"/></svg>
+        </a>
+        <button type="button" id="copyLink" aria-label="Copy link to this guide">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 0 1.4 1.4l4.6-4.6a3 3 0 0 0-4.2-4.2L10 8.4a1 1 0 0 0 1.4 1.4l2.4-2.4a1 1 0 0 1 1.4 1.4l-4.6 4.6zM13.4 10.6A1 1 0 0 0 12 9.2l-4.6 4.6a3 3 0 0 0 4.2 4.2l2.4-2.4a1 1 0 0 0-1.4-1.4l-2.4 2.4a1 1 0 0 1-1.4-1.4l4.6-4.6z"/></svg>
+        </button>
+        <span class="copied" id="copiedMsg" aria-live="polite"></span>
+      </div>
     </div>
 
-    <h2>Taking the Party Daytime</h2>
-    <p>Some of the best girls' nights in Charleston actually start in the afternoon. A BYOB harbor cruise lets the group celebrate on the water and still have energy for King Street that evening. Our <a href="/parties/charleston-party-boat.html">Charleston party boat guide</a> breaks down the catamarans, tiki boats and small private cruises. If the night out is part of a bachelorette weekend, the <a href="/bach-party/index.html">Charleston bachelorette party guide</a> has the full plan.</p>
+    <!-- ===== THINGS TO DO (all original cards kept) ===== -->
+    <section class="section" id="do">
+      <h2>Check Out &amp; This List</h2>
+      <p class="filter-empty" id="filterCount" aria-live="polite"></p>
+      <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3" id="ideaGrid">
+        <div class="col" data-cat="day water under75">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">On The Water</span>
+            <a href="https://coastalexpeditions.com/shem-creek/"><h3>Shem Creek Sunset Kayak Tour</h3></a>
+            <img src="img/chs-kayaking.png" alt="Kayakers paddling the Shem Creek salt marsh at sunset" loading="lazy">
+            <p class="neighborhood">Mt Pleasant, SC</p>
+            <p>Paddle the saltmarsh at golden hour as the shrimp boats come in — a quieter, more scenic alternative to a booze cruise. The perfect Charleston SC bachelorette party.</p>
+            <p class="guide-link"><a href="/bach-party/experiences/mehs-11kayak-akf.html">Shem Creek kayak tour details &rarr;</a></p>
+            <p class="cost"><strong>Estimated cost:</strong> $45–$65 per person</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day drinks under75">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Tasting</span>
+            <a href="http://www.highwiredistilling.com/"><h3>High Wire Distilling Tour</h3></a>
+            <img src="img/distillery-tour.png" alt="High Wire Distilling tour and tasting room" loading="lazy">
+            <p class="neighborhood">Old Naval Base / NoMo</p>
+            <p>A guided tasting through Charleston's own small-batch distillery, featuring spirits made from heirloom Southern grains.</p>
+            <p class="guide-link"><a href="/bach-party/experiences/wire-distill-akafd.html">High Wire Distilling tour details &rarr;</a></p>
+            <p class="cost"><strong>Estimated cost:</strong> $10 per person for the tour; tastings and cocktails extra</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day drinks">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Food Tour</span>
+            <a href="https://charlestonculinarytours.com/private-tours/bachelorette-bachelor-parties/"><h3>Charleston Culinary Walking Tour</h3></a>
+            <img src="img/culinary-walking-tours.png" alt="Guided food tasting tour in the French Quarter" loading="lazy">
+            <p class="neighborhood">French Quarter</p>
+            <p>A guided tasting crawl through historic Charleston eateries, with the stories behind the dishes served up alongside them.</p>
+            <p class="guide-link"><a href="/bach-party/experiences/cuminary-tourz-dajad.html">Culinary walking tour details &rarr;</a></p>
+            <p class="cost"><strong>Estimated cost:</strong> $85–$95 per person</p>
+          </div>
+        </div>
+        <div class="col" data-cat="rental night">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Entertainment</span>
+            <a href="https://michaelatyourplace.com"><h3>Michael At Your Place</h3></a>
+            <img src="img/mich-bach.jpg" alt="Michael At Your Place private bachelorette show in Charleston, SC" loading="lazy">
+            <p class="neighborhood">Charleston, Mount Pleasant &amp; the Beaches</p>
+            <p>Private bachelorette entertainment that comes to your rental, for brunch or late-night shows. As interactive or as hands-off as your group prefers, and last-minute dates are welcome.</p>
+            <p class="guide-link"><a href="/bach-party/experiences/micha0-ael-fnam.html">Michael At Your Place show details &rarr;</a></p>
+            <p class="cost"><strong>Estimated cost:</strong> $200 for up to 90 minutes, paid on arrival by cash, Venmo, or Cash App. Call or text 843-360-9438.</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day under75">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Puzzle Room</span>
+            <a href="https://www.charlestonescapegames.com/about-us/"><h3>Charleston Escape Room Challenge</h3></a>
+            <img src="img/escape-rooms.png" alt="Themed escape room on Upper King Street" loading="lazy">
+            <p class="neighborhood">Upper King</p>
+            <p>A themed hour of puzzle-solving with the crew before the night out — a fun, low-key way to kick off a Friday. This Charleston SC bachelorette involves heavy thinking.</p>
+            <p class="guide-link"><a href="/bach-party/experiences/adlnfa-room-escape.html">Escape room details &rarr;</a></p>
+            <p class="cost"><strong>Estimated cost:</strong> $30–$40 per person</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day under75">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Workshop</span>
+            <a href="https://www.candlefish.com/"><h3>Candlefish Candle-Making Class</h3></a>
+            <img src="img/candles.png" alt="Custom candles from a Candlefish candle-making class" loading="lazy">
+            <p class="neighborhood">King Street</p>
+            <p>Create custom, take-home fragrances at Candlefish — a relaxed, hands-on hour that makes a great favor for the whole group.</p>
+            <p class="cost"><strong>Estimated cost:</strong> $60 per person</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day under75">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">Shopping</span>
+            <h3>King Street Shopping</h3>
+            <img src="img/shop-king.png" alt="Boutiques and storefronts along King Street in downtown Charleston" loading="lazy">
+            <p class="neighborhood">King Street</p>
+            <p>Stroll down downtown's historic strip for chic local boutiques and retail therapy between the bigger group.</p>
+            <p class="cost"><strong>Estimated cost:</strong> Free to browse — plan $50–$200+ per person if you're buying</p>
+          </div>
+        </div>
+        <div class="col" data-cat="day night under75">
+          <div class="venue-card">
+            <span class="venue-tag tag-do">History</span>
+            <h3>Historic &amp; Ghost Tours</h3>
+            <img src="img/ghost.png" alt="Evening ghost tour through Charleston's historic district" loading="lazy">
+            <p class="neighborhood">Historic District</p>
+            <p>Take a private horse-drawn carriage ride by day or an evening ghost tour through the historic district for something a little spookier.</p>
+            <p class="cost"><strong>Estimated cost:</strong> $35–$50 per person (public tour); $250–$325 per group for a private carriage</p>
+          </div>
+        </div>
+        <div class="col" data-cat="night drinks">
+          <div class="venue-card">
+            <span class="venue-tag tag-tour">Bar Crawl</span>
+            <a href="https://pubtourcharleston.com/"><h3>Pub Tour Charleston</h3></a>
+            <img src="img/tour-pub.png" alt="Guided walking pub tour through the historic district" loading="lazy">
+            <p class="neighborhood">Historic District</p>
+            <p>A guided walking bar crawl built around tourist groups, weaving through downtown's historic taverns with a local guide who keeps the group moving, the stories coming, and the whole crew together between stops.</p>
+            <p class="cost"><strong>Estimated cost:</strong> Group rates available — inquire directly for bachelorette packages</p>
+          </div>
+        </div>
+        <div class="col" data-cat="rental" id="plan">
+          <div class="venue-card">
+            <span class="venue-tag tag-plan">Full-Service</span>
+            <a href="https://southernsoireechs.com/"><h3>Southern Soirée</h3></a>
+            <img src="img/southern-soiree.png" alt="Party setup and custom sugar cookies by Southern Soirée" loading="lazy">
+            <p>A Charleston-born party planner and decorator known for custom sugar cookies and thoughtful, personal touches on every setup.</p>
+            <p class="cost"><strong>Estimated cost:</strong> Packages start around $350, custom-quoted by group size and theme</p>
+          </div>
+        </div>
+        <div class="col" data-cat="rental">
+          <div class="venue-card">
+            <span class="venue-tag tag-plan">Concierge</span>
+            <a href="https://www.bienvenuechs.com/"><h3>Bienvenue Charleston</h3></a>
+            <img src="img/kayco-weekend.png" alt="Balloon garland and photo backdrop in a styled rental house" loading="lazy">
+            <p>Balloon garlands, Instagram-ready backdrops, and fridge-stocking service so your group can walk into a fully styled house in Charleston.</p>
+            <p class="guide-link"><a href="/bach-party/experiences/bienvenue-djda-dna.html">Bienvenue decor package details &rarr;</a></p>
+            <p class="cost"><strong>Estimated cost:</strong> Roughly $400–$1,000+ depending on package (comparable to similar local decor services — confirm with a quote)</p>
+          </div>
+        </div>
+      </div>
 
-  </article>
-</main>
+      <p class="disclosure">Book tours and classes 2–3 months ahead for peak spring and fall weekends. No business paid to be listed on this page.</p>
+      <div class="measure eat-guide" id="tours" style="margin-top:2.5rem">
+        <p>A boat day is one of the most-booked charters in Charleston. A <a href="/bach-party/charleston-bachelorette-boat-charters.html">boat charters</a> guide.</p>
+      </div>
 
-<footer class="text-white py-4">
-  <div class="container text-center">
-    <p class="mb-2">
-      <a href="https://www.facebook.com/partycharlestonsc" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/partycharlestonsc" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.tiktok.com/@partycharleston" target="_blank" rel="noopener">TikTok</a>
-    </p>
-    <p class="mb-0 small">&copy; 2026 Charleston Party Hub. All Rights Reserved.</p>
-  </div>
-</footer>
+    </section>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- ===== PICK YOUR VIBE ===== -->
+    <section class="section" id="vibe">
+      <p class="eyebrow">Not sure where to start?</p>
+      <h2>Pick Your Bachelorette Vibe</h2>
+      <p class="section-intro">Every bride is different. Match the weekend to her, then book from the list above.</p>
+      <div class="row g-4 row-cols-1 row-cols-md-2">
+        <div class="col">
+          <div class="vibe">
+            <img src="img/bach-photo4.png" alt="Bachelorette group enjoying a relaxed day in historic Charleston" loading="lazy" onerror="this.closest('.vibe').classList.add('is-empty')">
+            <span class="vibe__label" style="background:var(--orange)">Classy &amp; Chill</span>
+            <h3>Southern Charm Weekend</h3>
+            <p>A culinary walking tour, a Candlefish class, a private carriage ride, and a long dinner at Vern's or Oak Steakhouse. Brunch at Poogan's Porch on Sunday.</p>
+            <p class="vibe__plan">Best for spring, fall, and mixed-age groups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== BEACH DAY ===== -->
+    <section class="section measure eat-guide" id="beaches">
+      <h2>A Beach Day for Either Style of Party</h2>
+      <p>Both beaches sit about 25 to 30 minutes from downtown. Folly Beach is the barefoot, laid-back pick for the crew that wants beach bars, live music, and a day that turns into a night out without leaving the island. Isle of Palms is the polished choice, with wide, quieter sand and resort pools that suit a bride who would rather relax with a drink in hand than bar hop.</p>
+      <div class="pic-row">
+        <figure><img src="img/folly-beach-one.png" alt="Folly Beach near Charleston, SC" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Folly Beach</figcaption></figure>
+        <figure><img src="images/beachphoto.png" alt="Isle of Palms beach near Charleston, SC" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Isle of Palms</figcaption></figure>
+      </div>
+      <p>One thing to know before you pack the cooler: alcohol is not allowed on the sand at Folly Beach, Isle of Palms, or Sullivan's Island. Keep the drinks at the beach house, the pool, or the beach bars. </p>
+    </section>
+
+    <!-- ===== EAT & DRINK ===== -->
+    <section class="section measure eat-guide" id="eat">
+      <h2>Where To Eat &amp; Drink</h2>
+      <h3>Bachelorette brunch in Charleston</h3>
+      <p>Start with brunch at <a href="/bach-party/experiences/chuch-un099-akd.html">Church &amp; Union</a> on North Market Street, set inside a converted 100-year-old church with vaulted ceilings and stained glass. The long tables fit big groups, and the mimosa flight is the move for the bride. For a porch table instead, <a href="https://www.poogansporch.com/">Poogan's Porch</a> has served the French Quarter since 1976 from an 1891 Victorian house, so ask for the upstairs porch and order the shrimp and grits or the fried chicken and waffles. <a href="https://www.ironroserestaurant.com/">Iron Rose</a> does a courtyard brunch with live music on weekends inside the historic Mills House, and <a href="http://www.basickitchen.com/">Basic Kitchen</a> on King Street is the bright, plant-forward pick for easing the crew into day two.</p>
+
+      <div class="pic-row">
+        <figure><img src="img/church-and-union.png" alt="Brunch inside Church and Union, a converted church in downtown Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Church &amp; Union</figcaption></figure>
+        <figure><img src="img/poogan-porch.png" alt="Poogan's Porch restaurant in a Victorian house in the French Quarter" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Poogan's Porch</figcaption></figure>
+      </div>
+
+      <h3>Quick breakfast and coffee</h3>
+      <p>Not every morning needs a reservation. Callie's Hot Little Biscuit on Upper King or <a href="https://www.sweetpalmcoffee.com/">Sweet Palm Coffee</a> on King Street for a breakfast-to-lunch menu. How about <a href="http://www.weltonstinybakeshop.com/">Welton's Tiny Bakeshop</a> for sweet bakery.</p>
+      <div class="pic-row">
+        <figure><img src="img/sweet-palm.png" alt="Coffee and breakfast at Sweet Palm Coffee on King Street" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Sweet Palm Coffee</figcaption></figure>
+        <figure><img src="img/weltons.png" alt="Southern baked goods from Welton's Tiny Bakeshop" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Welton's Tiny Bakeshop</figcaption></figure>
+      </div>
+
+      <h3>Group dinner spots</h3>
+      <p>Dinner is where the city shows off. <a href="https://www.vernschs.com/">Vern's</a> is the hardest table in town to book, a candlelit neighborhood bistro on Bogard Street with a Michelin star. Around the corner on Coming Street, Chubby Fish takes no reservations and seats about 40, which makes it a better fit for a smaller crew. <a href="http://eattheordinary.com/">The Ordinary</a> turns an old bank on Upper King into an oyster hall where the order is a raw bar tower and a bottle of something bubbly, and 167 Raw on King Street is the walk-in pick for oysters, lobster rolls, and tuna burgers. For the dressed-up celebration dinner with the whole crew, book <a href="https://www.oaksteakhouse.com/location/oak-steakhouse-charleston">Oak Steakhouse</a> in its historic building on Broad Street.</p>
+      <div class="pic-row">
+        <figure><img src="img/verns.png" alt="Dinner at Vern's, a candlelit bistro in Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Vern's</figcaption></figure>
+        <figure><img src="img/the-oridinary.png" alt="Oyster tower at The Ordinary on Upper King Street" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>The Ordinary</figcaption></figure>
+      </div>
+
+      <h3>Rooftop bars</h3>
+      <p>Before dinner, string together a rooftop crawl: Stars Rooftop for 360-degree city views, The Rooftop at Vendue, and The Watch Rooftop Kitchen for harbor views with a drink in hand. Our <a href="/king-street-bar-crawl/rooftop-bars.html">rooftop bars</a> guide has the full list.</p>
+      <div class="pic-row">
+        <figure><img src="img/rooftopbar.png" alt="Drinks at a Charleston rooftop bar before dinner" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Rooftop drinks before dinner</figcaption></figure>
+        <figure><img src="img/the-vendue.png" alt="The Rooftop at Vendue overlooking downtown Charleston" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>The Rooftop at Vendue</figcaption></figure>
+      </div>
+      <p class="disclosure">All picks are our own. No restaurant paid to be featured on this list.</p>
+    </section>
+
+    <!-- ===== NIGHTLIFE (lead to the full guide) ===== -->
+    <section class="section" id="nightlife">
+      <div class="ride-lead">
+        <h2>Nightlife</h2>
+        <p>Our <a href="/bach-party/charleston-bachelorette-nightlife.html">Charleston bachelorette nightlife guide</a> has every bar and club we send groups to, plus how to start the night at the rental before heading out.</p>
+        <figure class="wide-video"><video src="img/p1.mp4" poster="img/p1-poster.jpg" controls muted playsinline preload="metadata" aria-label="Heading out tonight: downtown Charleston at night and the Ravenel Bridge at sunset"></video></figure>
+      </div>
+    </section>
+
+    <!-- ===== TRANSPORTATION (lead to the full guide) ===== -->
+    <section class="section" id="transport">
+      <div class="ride-lead">
+        <h2>Getting Around Charleston</h2>
+        <p>Downtown parking is tight, so skip the rental car and let someone else drive. <a href="https://www.lyft.com/rider/cities/charleston-sc">Lyft</a> and <a href="https://www.uber.com/global/en/r/cities/charleston-sc-us/">Uber</a> cover short hops between the house, dinner, and the bars, the free <a href="https://ridecarta.com/services/dash/">DASH shuttle</a> loops the peninsula during the day.</p>
+      </div>
+    </section>
+
+    
+    <!-- ===== PHOTO SPOTS ===== -->
+    <section class="section measure eat-guide" id="photos">
+      <p class="eyebrow">For the group photo</p>
+      <h2>Best Bachelorette Photo Spots in Charleston</h2>
+      <p>Charleston is made for group photos, so plan a golden-hour stop. <strong>Rainbow Row</strong> on East Bay Street is the classic pastel backdrop, and the <strong>Pineapple Fountain</strong> in Waterfront Park is a short walk away. The <strong>Battery</strong> and White Point Garden give you harbor views and grand old houses, and the cobblestone lanes off East Bay, like Chalmers Street, look great at any hour. Across the bridge, the docks at <strong>Shem Creek</strong> catch the best sunset in town. Inside the house, a <a href="#plan">balloon backdrop</a> from a local decor team gives you the shot for the group chat before you head out.</p>
+      <p>Tag us when you post. We share our favorite Charleston bachelorette photos and videos on <a href="https://www.tiktok.com/@partycharleston" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.instagram.com/partycharlestonsc" target="_blank" rel="noopener">Instagram</a>.</p>
+    </section>
+
+    <!-- ===== PLANNING TIMELINE ===== -->
+    <section class="section measure" id="timeline">
+      <p class="eyebrow">Maid of honor checklist</p>
+      <h2>When To Book What</h2>
+      <p class="section-intro">The groups that have the best weekends book in this order.</p>
+      <ol class="timeline">
+        <li><b>4 to 6 months out</b><span>Pick dates with the bride, send a budget poll to the group chat, and book the rental. Downtown houses for spring and fall go first.</span></li>
+        <li><b>3 months out</b><span>Book the boat charter, the celebration dinner, and any timed tours or classes. Reserve the decor package.</span></li>
+        <li><b>1 month out</b><span>Lock in entertainment at the rental, the party bus or limo, and brunch reservations. Collect money for the shared costs.</span></li>
+        <li><b>1 week out</b><span>Share the final guide, confirm every booking, check the weather, and remind everyone to pack an ID and walkable shoes.</span></li>
+      </ol>
+    </section>
+
+    
+    <!-- ===== MORE BACHELORETTE GUIDES ===== -->
+    <section class="section" id="guides">
+      <h2>Plan Every Part of the Trip</h2>
+      <p class="section-intro">Each of these guides goes deeper on one piece of the weekend.</p>
+      <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-3">
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-itinerary.html"><strong>Guide</strong><span>An hour-by-hour plan for the whole weekend.</span><em>Read the guide &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-boat-charters.html"><strong>Boat Charters</strong><span>Every boat, with prices and group sizes.</span><em>Compare boats &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/bachelorette-brunch-show-charleston-sc.html"><strong>Brunch Show</strong><span>Private entertainment at your rental, explained.</span><em>See how it works &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/where-to-stay-charleston-bachelorette.html"><strong>Where To Stay</strong><span>Downtown, Mount Pleasant, and the beaches compared.</span><em>Pick an area &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-nightlife.html"><strong>Nightlife</strong><span>Bars, clubs, karaoke, and bottle service.</span><em>Plan the night &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/charleston-bachelorette-transportation.html"><strong>Transportation</strong><span>Airport to last call, ride by ride.</span><em>Get around &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/folly-beach-bachelorette.html"><strong>Folly Beach</strong><span>A beach-bar bachelorette on the island.</span><em>Go to Folly &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/mount-pleasant-bachelorette.html"><strong>Mount Pleasant</strong><span>Shem Creek, Isle of Palms, and across the bridge.</span><em>Explore Mt Pleasant &rarr;</em></a></div>
+        <div class="col"><a class="guide-tile" href="/bach-party/fun-things-to-do-in-charleston-sc-girls-weekend.html"><strong>Girls Weekend</strong><span>Not a bachelorette? More for any girls trip.</span><em>See more &rarr;</em></a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="foot">
+    <div class="shell foot__main">
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.facebook.com/partycharlestonsc">Facebook</a></li>
+          <li><a href="https://www.instagram.com/partycharlestonsc">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@partycharleston">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__base">
+      <div class="shell">
+        <span>&copy; 2026 Party Charleston. All Rights Reserved.</span>
+        <nav aria-label="Legal">
+          <a href="/privacy-policy.html">Privacy Policy</a>
+          <a href="#top">Back to Top</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      var bar = document.getElementById('cardFilters');
+      var grid = document.getElementById('ideaGrid');
+      var note = document.getElementById('filterCount');
+      if (!bar || !grid) return;
+      bar.hidden = false;
+      var cols = grid.querySelectorAll('.col[data-cat]');
+      bar.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-filter]');
+        if (!b) return;
+        var f = b.getAttribute('data-filter'), shown = 0;
+        bar.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        cols.forEach(function (c) {
+          var on = f === 'all' || (' ' + c.getAttribute('data-cat') + ' ').indexOf(' ' + f + ' ') > -1;
+          c.hidden = !on; if (on) shown++;
+        });
+        note.textContent = f === 'all' ? '' : 'Showing ' + shown + ' of ' + cols.length + ' ideas';
+        if (window.dataLayer) window.dataLayer.push({ event: 'bach_filter', filter: f });
+      });
+    })();
+
+    (function () {
+      var btn = document.getElementById('copyLink');
+      var msg = document.getElementById('copiedMsg');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var url = window.location.href.split('#')[0];
+        try {
+          navigator.clipboard.writeText(url).then(function () {
+            msg.textContent = 'Link copied';
+            setTimeout(function () { msg.textContent = ''; }, 2000);
+          });
+        } catch (e) {
+          msg.textContent = url;
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
