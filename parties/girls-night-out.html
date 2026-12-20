@@ -212,8 +212,7 @@
     .vibe img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; margin-bottom: 1rem; background: var(--paper-deep); display: block; }
     .vibe.is-empty img { display: none; }
     .wide-video { margin: 1.5rem 0 0; }
-    .wide-video video { width: 100%; height: auto; max-height: 85vh; object-fit: contain; border-radius: 22px; background: var(--ink); display: block; margin-inline: auto; }
-    .pic-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .wide-video video { width: 100%; height: auto; max-height: 45vh; object-fit: contain; border-radius: 22px; background: var(--ink); display: block; margin-inline: auto; }    .pic-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
     .pic-row figure { margin: 0 !important; }
     .pic-row img { width: 100%; aspect-ratio: 4 / 3 !important; object-fit: cover; border-radius: 16px !important; display: block; background: var(--paper-deep); }
     .pic-row figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: .4rem; font-weight: 600; }
@@ -409,7 +408,7 @@
 
     <!-- HERO PHOTO: save as img/charleston-bachelorette-hero.png (1600 x 700 or larger) -->
     <figure class="hero-photo">
-      <img src="img/girls-night-charleston.png" alt="Girls night out in downtown Charleston, SC" width="1600" height="700" fetchpriority="high" onerror="this.closest('figure').classList.add('is-empty')">
+      <figure class="wide-video"><video src="img/p1.mp4" poster="img/p1-poster.jpg" controls muted playsinline preload="metadata" aria-label="Heading out tonight: downtown Charleston at night and the Ravenel Bridge at sunset"></video></figure>
     </figure>
     
     <div class="measure mt-5">
@@ -653,7 +652,6 @@
         <h2>Nightlife</h2>
         <p>Upper King is where the night happens. <a href="https://www.bourbonnbubbles.com/" target="_blank" rel="noopener">Bourbon N' Bubbles</a> at King and Spring is velvet booths and a deep champagne list, and <a href="https://www.prohibitioncharleston.com/" target="_blank" rel="noopener">Prohibition</a> at 547 King has live jazz and swing early and DJs late on weekends. For the dressed-up photo stop, <a href="https://www.hotelbennett.com/dine/camellias" target="_blank" rel="noopener">Camellias at Hotel Bennett</a> is the all-pink champagne lounge with the crystal chandelier.</p>
         <p>Close it out at <a href="https://www.republicreign.com/" target="_blank" rel="noopener">Republic Garden &amp; Lounge</a> at 462 King, with an open-air garden bar, DJs in the lounge and VIP booths for big groups. For more spots after dark, see our <a href="/charleston-party-scene/index.html">Charleston nightlife guide</a>.</p>
-        <figure class="wide-video"><video src="img/p1.mp4" poster="img/p1-poster.jpg" controls muted playsinline preload="metadata" aria-label="Heading out tonight: downtown Charleston at night and the Ravenel Bridge at sunset"></video></figure>
       </div>
     </section>
 
