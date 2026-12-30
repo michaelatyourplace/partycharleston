@@ -205,6 +205,25 @@
             filter: brightness(1.08);
         }
 
+        /* TikTok follow button (top of page) */
+        .tt-follow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 11px 22px;
+            border-radius: 50px;
+            background: #fff;
+            color: var(--pc-night);
+            font-weight: 700;
+            line-height: 1.2;
+            text-decoration: none;
+        }
+
+        .tt-follow:hover {
+            background: var(--pc-night);
+            color: #fff;
+        }
+
         .hero-wave {
             position: absolute;
             left: 0;
@@ -623,6 +642,9 @@
             <h1 class="display-3">Nights You Won't Forget</h1>
             <div class="hero-divider"></div>
             <p class="lead">Discover Why Charleston is the East Coast's Premier Party Destination.</p>
+            <div class="mt-4 mb-2">
+                <a class="tt-follow" href="https://www.tiktok.com/@partycharleston" target="_blank" rel="noopener"><i class="bi bi-tiktok" aria-hidden="true"></i> Follow us on TikTok</a>
+            </div>
             <a href="#reasons" class="btn btn-primary btn-lg mt-3">Find Out Why</a>
             <a href="#explore" class="btn btn-outline-light btn-lg mt-3 ms-sm-2">Explore the Guides</a>
         </div>
